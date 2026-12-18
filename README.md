@@ -36,11 +36,11 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 <table>
 <tr>
 <td width="50%" valign="top" align="center"><b>01 — Início</b><p><img src="Screenshot_20261218_065627.jpg" width="240" alt="01 — Início"></p><p>Acompanhe o status do console e acesse Gerenciar conexão ou Abrir navegador.</p></td>
-<td width="50%" valign="top" align="center"><b>02 — Conexão</b><p><img src="Screenshot_20261218_065455.jpg" width="240" alt="02 — Conexão"></p><p>Com o GoldHEN ativo e o ezRemote Client aberto, conecte o celular e o console à mesma rede. Informe o IP do PS4 e toque em Conectar.</p></td>
+<td width="50%" valign="top" align="center"><b>02 — Conexão</b><p><img src="Screenshot_20261218_073237.jpg" width="240" alt="02 — Conexão"></p><p>Com o GoldHEN ativo e o ezRemote Client aberto, conecte o celular e o console à mesma rede. Informe o IP do PS4 e toque em Conectar.</p></td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center"><b>03 — Navegador integrado</b><p><img src="Screenshot_20261218_071045.jpg" width="240" alt="03 — Navegador integrado"></p><p>O botão Abrir navegador, na tela inicial, abre diretamente a página inicial do SuperPSX. O envio de downloads pelo navegador é compatível apenas com o servidor Mocha.</p></td>
-<td width="50%" valign="top" align="center"><b>04 — Envio via FTP</b><p><img src="Screenshot_20261218_065458.jpg" width="240" alt="04 — Envio via FTP"></p><p>Ative o FTP no GoldHEN, abra a aba FTP, informe o IP do console e toque em Selecionar arquivo PKG para enviar um arquivo do celular.</p></td>
+<td width="50%" valign="top" align="center"><b>04 — Envio via FTP</b><p><img src="Screenshot_20261218_073241.jpg" width="240" alt="04 — Envio via FTP"></p><p>Ative o FTP no GoldHEN, abra a aba FTP, informe o IP do console e toque em Selecionar arquivo PKG para enviar um arquivo do celular.</p></td>
 </tr>
 </table>
 
