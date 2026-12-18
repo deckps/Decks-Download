@@ -60,4 +60,7 @@ Projeto independente, sem vínculo oficial com a Sony ou PlayStation. Utilize co
 
 ## Créditos
 
-Agradecimentos a [cy33hc](https://github.com/cy33hc) pelo [ezRemote Client](https://github.com/cy33hc/ps4-ezremote-client), utilizado na integração com o PS4. O Decks é um projeto independente.
+- Agradecimentos a [cy33hc](https://github.com/cy33hc) pelo [ezRemote Client](https://github.com/cy33hc/ps4-ezremote-client), utilizado na integração com o PS4.
+- Agradecimentos ao [SuperPSX](https://www.superpsx.com/), site integrado ao navegador do Decks e utilizado como fonte de páginas de origem do catálogo.
+
+O Decks é um projeto independente.
