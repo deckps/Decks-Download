@@ -2796,28 +2796,6 @@
     "addedAt": "2026-12-10T18:51:04.387Z"
   },
   {
-    "id": "8550c1e6-5af8-4382-b098-dcf9a3d631f5",
-    "name": "Android TV for PS4 16",
-    "category": "Aplicativos",
-    "platform": "PS4",
-    "description": "Projeto que transforma o PS4 em um dispositivo Android TV, permitindo utilizar aplicativos de streaming, reprodução de mídias e entretenimento diretamente no console, com suporte ao DualShock 4 como controle remoto.",
-    "developer": "odiecay",
-    "developerGithub": "https://github.com/odiecay",
-    "version": "0.10",
-    "cover": "",
-    "titleId": "ATVX16001",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 3166371840,
-      "contentId": "IV0000-ATVX16001_00-PS4ANDROIDTV1600",
-      "digest": "12775E48F74E19081004B2276EE4AD4B6771E00D88D98E91DDDD75928498B4F2",
-      "version": "0.10"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
     "id": "54d0c755-2cd2-4031-b5aa-5a0987ff0178",
     "name": "Animal Office",
     "category": "Temas",
@@ -3255,27 +3233,6 @@
         "archiveFormat": "pkg"
       }
     ],
-    "updates": [],
-    "dlcs": []
-  },
-  {
-    "id": "845f385c-ad90-4db7-8428-2464e97f65bc",
-    "name": "Apollo Save Tool",
-    "category": "Homebrews",
-    "platform": "PS4",
-    "description": "Ferramenta de gerenciamento de saves para PS4. Permite editar, importar, exportar e restaurar dados salvos, realizar backups, aplicar cheats e baixar saves de jogos através de uma biblioteca online.",
-    "developer": "Bucanero",
-    "version": "02.4.0",
-    "cover": "",
-    "titleId": "APOL00004",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 22806528,
-      "contentId": "IV0000-APOL00004_00-APOLLO0000000PS4",
-      "digest": "94FD75641A6A41DA16809633F845B03BCF3E60CA42887BB71FE9591CBAB3B10C",
-      "version": "02.4.0"
-    },
-    "base": [],
     "updates": [],
     "dlcs": []
   },
@@ -5435,27 +5392,6 @@
     "dlcs": [],
     "themeArchiveAuthorized": true,
     "addedAt": "2026-12-10T18:51:04.391Z"
-  },
-  {
-    "id": "851052c9-8d5a-49e5-bfdb-2a72cee37778",
-    "name": "Avatar Changer",
-    "category": "Homebrews",
-    "platform": "PS4",
-    "description": "Personalize seu perfil no PS4 com avatares exclusivos e imagens personalizadas. Altere sua foto de perfil e nome de usuário de forma simples e rápida, diretamente pelo console, sem precisar acessar a PSN.",
-    "developer": "Lapy",
-    "version": "v1.02",
-    "cover": "",
-    "titleId": "LAPY20015",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 54788096,
-      "contentId": "ED1234-LAPY20015_00-0000000000000000",
-      "digest": "088FAEEE5AD262DEDE74145409A78C339B45E281C098F75F16889DFC89AF7816",
-      "version": "v1.02"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
   },
   {
     "id": "0df2e327-fa41-4b53-8820-f8b4b8346a1f",
@@ -8090,28 +8026,6 @@
     "dlcs": []
   },
   {
-    "id": "a3d05b4a-8e93-47cb-aed0-6cedb076edd3",
-    "name": "EmuSuNi",
-    "category": "Emuladores",
-    "platform": "PS4",
-    "description": "Emulador multissistema para PS4 que permite jogar clássicos de diversas plataformas, como Super Nintendo, PSP, PS1, Nintendo 64 e Dreamcast, com melhorias gráficas, conquistas e recursos de salvamento.",
-    "developer": "Arturo Fuentes",
-    "developerGithub": "https://github.com/arturofuentes1988",
-    "version": "00.27",
-    "cover": "",
-    "titleId": "EMSN00001",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 219611136,
-      "contentId": "IV0000-EMSN00001_00-EMUSUNI000000000",
-      "digest": "EED4A248CB03FF7A66810C225A64B158898AA391D61482A01D46CE7A1537FBCF",
-      "version": "00.27"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
     "id": "45477340-1d1d-4b94-bba7-119fbd8846b5",
     "name": "End of Eternity 4K HD Edition",
     "cusa": "",
@@ -9964,28 +9878,6 @@
     "themePreviewLayout": "paired"
   },
   {
-    "id": "f4de2f95-2874-487b-a96b-09a642706213",
-    "name": "Hyper Neiva",
-    "category": "Homebrews",
-    "platform": "PS4",
-    "description": "Aplicativo multifuncional para PS4 que reúne gerenciamento de arquivos, reprodução de músicas e vídeos, downloads, emuladores e diversas ferramentas para o console.",
-    "developer": "Marco Neiva",
-    "developerGithub": "https://github.com/marconeivajp",
-    "version": "4.24",
-    "cover": "",
-    "titleId": "MARC00001",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 185466880,
-      "contentId": "UP0001-MARC00001_00-0000000000000000",
-      "digest": "2A44859DFC6F4F9F1A3D233577D4B2104330DD065E1E1FBDD7DF6298B179629A",
-      "version": "4.24"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
     "id": "9cc5826b-e244-47a3-91b8-694eb655d7f5",
     "name": "ICO PS2-PS4 Ported",
     "cusa": "",
@@ -10038,28 +9930,6 @@
     "dubPtBr": null,
     "subPtBr": null,
     "editions": [],
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
-    "id": "dc97a4c5-efa4-4f6f-a064-e9fde5173e25",
-    "name": "Itemzflow Game Manager",
-    "category": "Homebrews",
-    "platform": "PS4",
-    "description": "Gerenciador de jogos e alternativa ao menu original do PS4. Permite organizar e iniciar jogos, instalar PKGs, realizar backups de jogos e saves, reconstruir o banco de dados e personalizar a interface com capas e temas. Requer um PS4 desbloqueado.",
-    "developer": "LightningMods e Masterzorag",
-    "developerGithub": "https://github.com/LightningMods",
-    "version": "01.09",
-    "cover": "",
-    "titleId": "ITEM00001",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 27131904,
-      "contentId": "IV0002-ITEM00001_00-STOREUPD00000000",
-      "digest": "F06754331BCB182B606D73920B664622A279886F6E920FBF8509C1AAC8339477",
-      "version": "01.09"
-    },
     "base": [],
     "updates": [],
     "dlcs": []
@@ -10676,28 +10546,6 @@
     "dlcs": []
   },
   {
-    "id": "f4d22ec3-d80b-47c4-b5fe-0dba8332c0a2",
-    "name": "NaviFreq",
-    "category": "Aplicativos",
-    "platform": "PS4",
-    "description": "Cliente de streaming musical para PS4 integrado ao Navidrome. Permite navegar por álbuns, pesquisar músicas, organizar filas de reprodução e utilizar os modos aleatório e repetição. Possui interface em 1080p, controle de volume e visualizador de áudio de 24 bandas em tempo real. Requer acesso a um servidor Navidrome.",
-    "developer": "TechFreq",
-    "developerGithub": "https://github.com/TechFreq",
-    "version": "0.5.9",
-    "cover": "",
-    "titleId": "NAVF00001",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 10420224,
-      "contentId": "IV0000-NAVF00001_00-NAVIFQHOMEAPP000",
-      "digest": "85BCD788A197C40B98FA07DD1051B023163463E09EC4D4FBC2BF511502FCDFC4",
-      "version": "0.5.9"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
     "id": "f5bd5c8e-7094-4f9e-9dd6-e40acc7e1490",
     "name": "NBA Jam 2004 PS2-PS4 Ported",
     "cusa": "",
@@ -11041,28 +10889,6 @@
     "themeType": "dynamic"
   },
   {
-    "id": "f0d42d8e-b6a8-4cee-849c-c26c0b27685e",
-    "name": "OrbisWeb",
-    "category": "Aplicativos",
-    "platform": "PS4",
-    "description": "Navegador de internet moderno para PS4, baseado no motor WebKit, com suporte a múltiplas abas, downloads, extensões, WebGL, WebGPU e WebAssembly. Oferece uma experiência de navegação mais completa que o navegador original do console.",
-    "developer": "iHaeDeez",
-    "developerGithub": "https://github.com/iHaiDeeZ",
-    "version": "01.00",
-    "cover": "",
-    "titleId": "WISP00001",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 660013056,
-      "contentId": "IV0000-WISP00001_00-WISPBROWSER00000",
-      "digest": "754F7AC60AFE40C6DE6FD6296BF50DD5AC1B3AB90F99B40FAA169DC25A784C0A",
-      "version": "01.00"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
     "id": "7afae344-be8d-4ad8-a252-3e4bb56dacf6",
     "name": "Over the Hedge PS2 – PS4 Ported",
     "cusa": "",
@@ -11272,93 +11098,6 @@
     "dlcs": []
   },
   {
-    "id": "4cdf9698-a815-4c51-8cf5-965b7a2968e4",
-    "name": "PKG Installer",
-    "category": "Homebrews",
-    "platform": "PS4",
-    "description": "Ferramenta de instalação remota de arquivos PKG, integrada ao aplicativo Deck's. Permite receber solicitações de download pelo celular e baixar os arquivos diretamente no PS4, inclusive em segundo plano. Requer GoldHEN ativo e conexão com a mesma rede do celular.",
-    "developer": "",
-    "developerGithub": "",
-    "version": "02.12",
-    "cover": "",
-    "titleId": "RMTC00001",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 66977792,
-      "contentId": "IV0001-RMTC00001_00-RMTC000010201200",
-      "digest": "0F808CFBACC5E4015571AEAD0AFA3439DEC0DEDB71C4A14ECEC82CD11814F499",
-      "version": "02.12"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
-    "id": "920640b2-350e-4aed-b1c5-4d6efa49f68e",
-    "name": "Playfin",
-    "category": "Aplicativos",
-    "platform": "PS4",
-    "description": "Cliente Jellyfin para PS4 que permite assistir a filmes, séries e TV ao vivo, ouvir músicas e baixar conteúdos para reprodução offline. Possui suporte a 1080p, legendas, múltiplas faixas de áudio e personalização de temas. Requer acesso a um servidor Jellyfin.",
-    "developer": "LowganDev",
-    "developerGithub": "https://github.com/LowganDev",
-    "version": "02.04",
-    "cover": "",
-    "titleId": "PLFN00000",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 57016320,
-      "contentId": "IV0001-PLFN00000_00-PLFN000000100000",
-      "digest": "1DECD0797779712D1CC8D5254D23B4AB9340C3CDE280E780503781C54E099E74",
-      "version": "02.04"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
-    "id": "ee388bbc-9b68-412d-a7a2-3bee7247ddad",
-    "name": "PlayTube",
-    "category": "Aplicativos",
-    "platform": "PS4",
-    "description": "Cliente alternativo do YouTube para PS4, que permite assistir a vídeos, transmissões ao vivo e Shorts em até 1080p. Conta com bloqueio de segmentos patrocinados, suporte a legendas, playlists e login na conta do YouTube, com interface adaptada ao controle do console.",
-    "developer": "LowganDev",
-    "version": "v1.4.0",
-    "cover": "",
-    "titleId": "PLTB00000",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 53608448,
-      "contentId": "IV0001-PLTB00000_00-PLTB000000100000",
-      "digest": "B37C7157075C9B06878952BE75AB01E01CED6917F1E859EF18D347FD96ADED4B",
-      "version": "v1.4.0"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
-    "id": "2ddd92a6-aaa9-4efa-bec2-d0ca67203cc9",
-    "name": "Plugin Manager",
-    "category": "Homebrews",
-    "platform": "PS4",
-    "description": "Aplicativo para gerenciar plugins do GoldHEN diretamente no PS4, permitindo configurar plugins por jogo, editar configurações e realizar backups sem precisar de um computador.",
-    "developer": "aidam1980",
-    "developerGithub": "https://github.com/aidam1980",
-    "version": "2.01",
-    "cover": "",
-    "titleId": "PLUG00001",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 7667712,
-      "contentId": "IV0000-PLUG00001_00-PLUGINEDITOR0001",
-      "digest": "8E7DFA9891474206B793F5EA563790598A94492C99783405C0D4A130D9FF8017",
-      "version": "2.01"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
     "id": "c3a07e00-3c3c-4d8c-af85-3efce7a01a06",
     "name": "Pro Evolution Soccer 6 PS2-PS4 Ported",
     "cusa": "",
@@ -11392,94 +11131,6 @@
     "dubPtBr": null,
     "subPtBr": null,
     "editions": [],
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
-    "id": "8b20ba66-9ffe-4dbc-a214-b0663cd6f49d",
-    "name": "PS MTP Explorer",
-    "category": "Homebrews",
-    "platform": "PS4",
-    "description": "Gerenciador de arquivos para PS4 que permite transferir arquivos entre celulares Android, dispositivos USB e o armazenamento do console. Possui instalação direta de PKGs via cabo USB, visualizador de imagens, editor de textos e reprodutor de músicas e vídeos. Compatível com o aplicativo auxiliar JetBird para Android. Requer GoldHEN ativo e um cabo USB com suporte à transferência de dados (MTP).",
-    "developer": "nueex",
-    "developerGithub": "https://github.com/nueex",
-    "version": "03.00",
-    "cover": "",
-    "titleId": "NUEX00001",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 7012352,
-      "contentId": "IV0000-NUEX00001_00-NUEEXMTP00000000",
-      "digest": "6140CADC30397BF9B3C3E06B7555BFC812AB397D7CDF17B8A0BF3AAEB138B88F",
-      "version": "03.00"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
-    "id": "1656beb5-1187-4313-8daf-87876905215c",
-    "name": "PS4 Ambilight",
-    "category": "Homebrews",
-    "platform": "PS4",
-    "description": "Ferramenta de iluminação ambiente que sincroniza fitas de LED RGB com as cores exibidas na tela do PS4 em tempo real, proporcionando maior imersão durante os jogos. Permite configurar o brilho, as cores e a distribuição dos LEDs sem precisar de computador ou placa de captura. Requer GoldHEN ativo, uma fita de LED compatível e um controlador WLED conectado à mesma rede.",
-    "developer": "mitchshimy",
-    "developerGithub": "https://github.com/mitchshimy",
-    "version": "1.02",
-    "cover": "",
-    "titleId": "SHMY00091",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 7667712,
-      "contentId": "IV0000-SHMY00091_00-PS4AMBILIGHT0000",
-      "digest": "ACA98CE3DB26396564025F7B68AF20AC18F009DA1598367E46CF86A2DA540763",
-      "version": "1.02"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
-    "id": "b9512506-510f-4ae3-8705-d97bc6f6081a",
-    "name": "PS4-Xplorer 2.0",
-    "category": "Homebrews",
-    "platform": "PS4",
-    "description": "Gerenciador de arquivos para PS4 que permite copiar, mover, renomear, excluir e organizar arquivos do armazenamento interno e de dispositivos USB. Possui suporte a FTP, instalação de múltiplos PKGs e visualização de informações dos pacotes. Requer um PS4 desbloqueado e não exige assinatura.",
-    "developer": "Lapy",
-    "developerGithub": "https://github.com/Lapy055",
-    "version": "02.10",
-    "cover": "",
-    "titleId": "LAPY20009",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 63832064,
-      "contentId": "ED1234-LAPY20009_00-PS4XPLORER200000",
-      "digest": "F3F8BE94E8B09FFF2035001AC5C215CB714D5FC5AF6C06A593342E178245DAFE",
-      "version": "02.10"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
-    "id": "5b85242d-e584-4c1f-acd6-811763e59961",
-    "name": "PSBox Cloud Gaming",
-    "category": "Aplicativos",
-    "platform": "PS4",
-    "description": "Aplicativo que permite jogar títulos do Xbox Cloud Gaming diretamente no PS4 via streaming, sem precisar baixar ou instalar os jogos no console.",
-    "developer": "RafaelNGP",
-    "developerGithub": "https://github.com/RafaelNGP",
-    "version": "01.93",
-    "cover": "",
-    "titleId": "PSBX00001",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 146866176,
-      "contentId": "IV0000-PSBX00001_00-PSBOXCLOUDGAME00",
-      "digest": "1DB6278A9D7A412B5073D45F3377FCAB0AF8999D4D677B5F202FB24E160EF3C2",
-      "version": "01.93"
-    },
     "base": [],
     "updates": [],
     "dlcs": []
@@ -11641,28 +11292,6 @@
     "dubPtBr": null,
     "subPtBr": null,
     "editions": [],
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
-    "id": "726e86f0-3bdf-4131-a73a-f3051c6db93d",
-    "name": "RPCS3 Port For PS4",
-    "category": "Emuladores",
-    "platform": "PS4",
-    "description": "Port não oficial do emulador RPCS3 para PS4, com o objetivo de executar jogos de PlayStation 3 diretamente no console. O projeto ainda está em fase experimental.",
-    "developer": "Roberix Studio & Mifi Studios",
-    "developerGithub": "https://github.com/RoberixStudios",
-    "version": "00.40",
-    "cover": "",
-    "titleId": "RPCS30010",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 138936320,
-      "contentId": "IV0000-RPCS30010_00-RPCS3NATIVE00001",
-      "digest": "EA7717A74867816E0827A1061DD25EA934FCE584B3FF6FF9B09F7575EAA8F69B",
-      "version": "00.40"
-    },
     "base": [],
     "updates": [],
     "dlcs": []
@@ -11895,52 +11524,6 @@
     "base": [],
     "updates": [],
     "dlcs": []
-  },
-  {
-    "id": "7fbf4a99-52bf-42de-a272-6e1ecbc58061",
-    "name": "SteamLink PS4 - English Build",
-    "category": "Aplicativos",
-    "platform": "PS4",
-    "description": "Jogue os jogos da sua biblioteca Steam diretamente no PS4 através do Remote Play, com transmissão de até 1080p a 60 FPS e suporte ao DualShock 4. Requer um computador ligado com a Steam aberta, Remote Play ativado e ambos os dispositivos conectados à mesma rede. Não exige assinatura paga. Interface em inglês.",
-    "developer": "kidseib, raulllima e colaboradores",
-    "developerGithub": "https://github.com/kidseib",
-    "version": "1.0.45",
-    "cover": "",
-    "titleId": "STLQ00001",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 12582912,
-      "contentId": "IV0000-STLQ00001_00-STEAMLINKPROBE00",
-      "digest": "885D57DAA0EB45E426B1B3966901B9F077DFF4B1D368C3BB4EB3EDD03316F31D",
-      "version": "1.0.45"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": [],
-    "accentColor": ""
-  },
-  {
-    "id": "86baa254-8a3b-42cb-b472-aeaa9e9e43d6",
-    "name": "Switchfin",
-    "category": "Aplicativos",
-    "platform": "PS4",
-    "description": "Cliente não oficial do Jellyfin que permite assistir a filmes, séries, canais de TV ao vivo e ouvir músicas diretamente no PS4. Possui suporte a legendas, diferentes faixas de áudio e reprodução de mídia via WebDAV, FTP, SFTP e HTTP. Requer acesso a um servidor Jellyfin ou uma fonte de mídia compatível.",
-    "developer": "dragonflylee",
-    "developerGithub": "https://github.com/dragonflylee",
-    "version": "00.96",
-    "cover": "",
-    "titleId": "SFIN00000",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 58654720,
-      "contentId": "IV0001-SFIN00000_00-SFIN000000009600",
-      "digest": "2F446063800EB9C0C495375D05F67160D2049FDF623E2CC0BD5A6AAF04309C73",
-      "version": "00.96"
-    },
-    "base": [],
-    "updates": [],
-    "dlcs": [],
-    "accentColor": ""
   },
   {
     "id": "be72fde9-3c6e-42c2-9239-2591c5683f88",
@@ -12655,27 +12238,6 @@
     "dubPtBr": null,
     "subPtBr": null,
     "editions": [],
-    "base": [],
-    "updates": [],
-    "dlcs": []
-  },
-  {
-    "id": "1fdd17ad-7838-4a38-a6fe-ef8184b5b413",
-    "name": "Xcloud4",
-    "category": "Aplicativos",
-    "platform": "PS4",
-    "description": "Cliente não oficial do Xbox Cloud Gaming para PS4, que permite jogar títulos do Xbox diretamente pelo console, via streaming, com qualidade de até 1080p e suporte ao DualShock 4. Requer GoldHEN, conexão estável com a internet e uma assinatura compatível do Xbox Game Pass para jogos que exigem assinatura.",
-    "developer": "asp11edgr",
-    "version": "v1.3.0 BETA",
-    "cover": "",
-    "titleId": "XCLD00003",
-    "homebrewPkg": {
-      "url": "",
-      "sizeBytes": 18219008,
-      "contentId": "IV0000-XCLD00003_00-XCLOUD4PUBLIC000",
-      "digest": "40FFD0CAA3CE0F25BEB216581025856ECFA055501BEDEF7601294F4F10027912",
-      "version": "v1.3.0 BETA"
-    },
     "base": [],
     "updates": [],
     "dlcs": []
