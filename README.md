@@ -29,3 +29,7 @@ Lobby — comunidade PlayStation. O convite oficial será adicionado em breve.
 ## Aviso
 
 Projeto independente, sem vínculo oficial com a Sony ou PlayStation. Utilize conteúdo que você tenha autorização para baixar.
+
+## Créditos
+
+Agradecimentos a [cy33hc](https://github.com/cy33hc) pelo [ezRemote Client](https://github.com/cy33hc/ps4-ezremote-client), utilizado na integração com o PS4. O Decks é um projeto independente.
