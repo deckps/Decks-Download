@@ -1,3 +1,5 @@
+![Decks — Seu PS4, seus downloads](banner-1.png)
+
 # Decks
 
 **Seu PS4, seus downloads, direto do celular.**
