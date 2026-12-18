@@ -13,6 +13,10 @@ Decks é um aplicativo gratuito para Android que permite gerenciar e enviar down
 - Envio de downloads ao console pela rede local.
 - Downloads em segundo plano no PS4.
 
+## Compatibilidade
+
+PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não foram confirmadas.
+
 ## Instalação
 
 1. Instale o APK do Decks no Android.
@@ -22,7 +26,9 @@ Decks é um aplicativo gratuito para Android que permite gerenciar e enviar down
 
 ## Download
 
-A versão pública do APK será disponibilizada na seção [Releases](https://github.com/deckps/Decks-Download/releases).
+[**Baixar Decks APK**](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)
+
+[Ver versão mais recente](https://github.com/deckps/Decks-Download/releases/latest)
 
 ## Comunidade
 
