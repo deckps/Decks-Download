@@ -21969,5 +21969,2432 @@
     "base": [],
     "updates": [],
     "dlcs": []
+  },
+  {
+    "id": "a097fd24-8de4-4a44-a344-c4f222b251b9",
+    "name": "10 3D Images - Super Skylines",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/10%203D%20Images%20-%20Super%20Skylines.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/10%203D%20Images%20-%20Super%20Skylines.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "10 3D Images - Super Skylines",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/2irqvcrzhl4s623/10%203D%20Images%20-%20Super%20Skylines.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.660Z"
+  },
+  {
+    "id": "3fa81449-924f-4372-8e0e-882aff1c285e",
+    "name": "10 Images - 1800s Japanese Trade - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/10%20Images%20-%201800s%20Japanese%20Trade%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/10%20Images%20-%201800s%20Japanese%20Trade%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "10 Images - 1800s Japanese Trade - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/vs0b0facop04etb/10%20Images%20-%201800s%20Japanese%20Trade%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.706Z"
+  },
+  {
+    "id": "9b0a8122-36be-4752-8fdf-e8d5483c8059",
+    "name": "10 Images - 1800s Japanese Work - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/10%20Images%20-%201800s%20Japanese%20Work%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/10%20Images%20-%201800s%20Japanese%20Work%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "10 Images - 1800s Japanese Work - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/mizlbd78vsdfy07/10%20Images%20-%201800s%20Japanese%20Work%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.706Z"
+  },
+  {
+    "id": "4c0bac90-36b3-4210-876d-233e7f9b4e8e",
+    "name": "10 Images - Japanese Landscapes - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/10%20Images%20-%20Japanese%20Landscapes%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/10%20Images%20-%20Japanese%20Landscapes%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "10 Images - Japanese Landscapes - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/cr1cl0sivw6icg7/10%20Images%20-%20Japanese%20Landscapes%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.707Z"
+  },
+  {
+    "id": "a204a846-c4c7-4315-8003-b0de869b303c",
+    "name": "10 Images - Japanese Sights - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/10%20Images%20-%20Japanese%20Sights%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/10%20Images%20-%20Japanese%20Sights%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "10 Images - Japanese Sights - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/ap9hld7c9f9nyw6/10%20Images%20-%20Japanese%20Sights%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.707Z"
+  },
+  {
+    "id": "f1889648-9c34-451a-aa0d-ad5ccaed780e",
+    "name": "13 SENTINELS - AEGIS RIM - Theme A",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/13%20SENTINELS%20-%20AEGIS%20RIM%20-%20Theme%20A.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/13%20SENTINELS%20-%20AEGIS%20RIM%20-%20Theme%20A.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "13 SENTINELS - AEGIS RIM - Theme A",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/e7qzcyz6uhweios/13%20SENTINELS%20-%20AEGIS%20RIM%20-%20Theme%20A.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.707Z"
+  },
+  {
+    "id": "303993cc-1f31-4e7a-a7cd-d2fdf069c6ed",
+    "name": "3D Black Hole Escape - Slide N Go",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/3D%20Black%20Hole%20Escape%20-%20Slide%20N%20Go.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/3D%20Black%20Hole%20Escape%20-%20Slide%20N%20Go.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "3D Black Hole Escape - Slide N Go",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/63w7cq4ju4pldo0/3D%20Black%20Hole%20Escape%20-%20Slide%20N%20Go.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.707Z"
+  },
+  {
+    "id": "a576fe40-ca98-4725-8c0d-5f67a55a38dc",
+    "name": "3D Jack O'Lantern - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/3D%20Jack%20O'Lantern%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/3D%20Jack%20O'Lantern%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "3D Jack O'Lantern - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/81ydq4fx7gtg1wr/3D%20Jack%20O'Lantern%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.707Z"
+  },
+  {
+    "id": "00309a04-b7ba-4ea6-871c-5a3efb839e4b",
+    "name": "3D Poseidons Aquarium - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/3D%20Poseidons%20Aquarium%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/3D%20Poseidons%20Aquarium%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "3D Poseidons Aquarium - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/xukprfdra9ku8mx/3D%20Poseidons%20Aquarium%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.708Z"
+  },
+  {
+    "id": "054d34ce-c4e1-4170-be8a-7b2310cb2dd6",
+    "name": "3D Retaliation Rampage Interactive - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/3D%20Retaliation%20Rampage%20Interactive%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/3D%20Retaliation%20Rampage%20Interactive%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "3D Retaliation Rampage Interactive - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/l897hofk5hyaw0w/3D%20Retaliation%20Rampage%20Interactive%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.708Z"
+  },
+  {
+    "id": "b4f96670-b205-4b3a-a5b6-7880a0d7068b",
+    "name": "3ON3 CBT",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/3ON3%20CBT.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/3ON3%20CBT.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "3ON3 CBT",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/1hix6fz3e1gseam/3ON3%20CBT.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.708Z"
+  },
+  {
+    "id": "50df388e-fcfc-45f1-a98c-90d7b0788ea2",
+    "name": "4 Goddesses Online - Chosen Ones CPU Candidates",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4%20Goddesses%20Online%20-%20Chosen%20Ones%20CPU%20Candidates.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4%20Goddesses%20Online%20-%20Chosen%20Ones%20CPU%20Candidates.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4 Goddesses Online - Chosen Ones CPU Candidates",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/i10os0qs7ovh979/4%20Goddesses%20Online%20-%20Chosen%20Ones%20CPU%20Candidates.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.708Z"
+  },
+  {
+    "id": "50870899-7580-492d-b318-784029719bc3",
+    "name": "4 Goddesses Online - Chosen Ones CPUs",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4%20Goddesses%20Online%20-%20Chosen%20Ones%20CPUs.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4%20Goddesses%20Online%20-%20Chosen%20Ones%20CPUs.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4 Goddesses Online - Chosen Ones CPUs",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/ixlekr0oz9xc9xa/4%20Goddesses%20Online%20-%20Chosen%20Ones%20CPUs.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.708Z"
+  },
+  {
+    "id": "b6eab4f9-cda0-4648-9503-87ae258b010e",
+    "name": "4 Goddesses Online - Goddesses Advent",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4%20Goddesses%20Online%20-%20Goddesses%20Advent.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4%20Goddesses%20Online%20-%20Goddesses%20Advent.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4 Goddesses Online - Goddesses Advent",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/7ucb9vuye4gjo2h/4%20Goddesses%20Online%20-%20Goddesses%20Advent.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.708Z"
+  },
+  {
+    "id": "7191ca2d-c076-49a7-99e7-6f04857f164b",
+    "name": "4 Goddesses Online - Pixel",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4%20Goddesses%20Online%20-%20Pixel.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4%20Goddesses%20Online%20-%20Pixel.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4 Goddesses Online - Pixel",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/1mm7s0f5hj1fhsf/4%20Goddesses%20Online%20-%20Pixel.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.709Z"
+  },
+  {
+    "id": "78eea970-5d88-40c3-8a2e-82a599d81259",
+    "name": "4K - Abstract Waves - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4K%20-%20Abstract%20Waves%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4K%20-%20Abstract%20Waves%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4K - Abstract Waves - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/v5rzv0luspmw6ra/4K%20-%20Abstract%20Waves%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.710Z"
+  },
+  {
+    "id": "9f6cecaf-ea70-436c-a52e-072bced96d8b",
+    "name": "4K - Autumn Forest - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4K%20-%20Autumn%20Forest%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4K%20-%20Autumn%20Forest%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4K - Autumn Forest - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/80z7b559wlnr9g9/4K%20-%20Autumn%20Forest%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.710Z"
+  },
+  {
+    "id": "552a9f60-a2d5-43fd-8755-720258171709",
+    "name": "4K - Beautiful Eyes Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4K%20-%20Beautiful%20Eyes%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4K%20-%20Beautiful%20Eyes%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4K - Beautiful Eyes Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/re2wywdcv9hynd8/4K%20-%20Beautiful%20Eyes%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.711Z"
+  },
+  {
+    "id": "657c3162-738f-48ea-a75b-0a8eda7b306d",
+    "name": "4K - Brain Breaker - Horror Dark Jungle - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4K%20-%20Brain%20Breaker%20-%20Horror%20Dark%20Jungle%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4K%20-%20Brain%20Breaker%20-%20Horror%20Dark%20Jungle%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4K - Brain Breaker - Horror Dark Jungle - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/kjyd6wo34d28lmx/4K%20-%20Brain%20Breaker%20-%20Horror%20Dark%20Jungle%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.711Z"
+  },
+  {
+    "id": "97d455d4-02c4-4eca-aae6-e7644428036d",
+    "name": "4K - Valentine Date",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4K%20-%20Valentine%20Date.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4K%20-%20Valentine%20Date.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4K - Valentine Date",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/oey0by4fdukz473/4K%20-%20Valentine%20Date.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.711Z"
+  },
+  {
+    "id": "ede127bb-a418-4595-a4f5-742181643c2b",
+    "name": "4K - Valentine Mystery",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4K%20-%20Valentine%20Mystery.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4K%20-%20Valentine%20Mystery.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4K - Valentine Mystery",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/njj4cred72xhdkw/4K%20-%20Valentine%20Mystery.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.711Z"
+  },
+  {
+    "id": "c493c717-27c5-47c5-8427-fba5b3519f2e",
+    "name": "4K - Valentine Stars",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4K%20-%20Valentine%20Stars.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4K%20-%20Valentine%20Stars.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4K - Valentine Stars",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/ir9iz7v2ia6bwt5/4K%20-%20Valentine%20Stars.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.711Z"
+  },
+  {
+    "id": "1c953365-2730-4aea-bf61-66ca8bcacf48",
+    "name": "4K - Valentine Tree",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4K%20-%20Valentine%20Tree.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4K%20-%20Valentine%20Tree.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4K - Valentine Tree",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/k81f3n9jilmfw91/4K%20-%20Valentine%20Tree.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.711Z"
+  },
+  {
+    "id": "ea72ac19-104e-46cb-a0aa-bf79f2e6a91a",
+    "name": "4ThePlayers - Dynamisches Design",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/4ThePlayers%20-%20Dynamisches%20Design.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/4ThePlayers%20-%20Dynamisches%20Design.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "4ThePlayers - Dynamisches Design",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/76riba7d8k51vyl/4ThePlayers%20-%20Dynamisches%20Design.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.712Z"
+  },
+  {
+    "id": "94c91822-27cf-402e-8acb-0a7356459125",
+    "name": "A Good Librarian Like a Good Shepherd - Library Party",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/A%20Good%20Librarian%20Like%20a%20Good%20Shepherd%20-%20Library%20Party.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/A%20Good%20Librarian%20Like%20a%20Good%20Shepherd%20-%20Library%20Party.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "A Good Librarian Like a Good Shepherd - Library Party",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/xyxe8rg3z7zcywc/A%20Good%20Librarian%20Like%20a%20Good%20Shepherd%20-%20Library%20Party.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.712Z"
+  },
+  {
+    "id": "a424f88d-d28e-45f0-be23-749066cca640",
+    "name": "A Hole New World",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/A%20Hole%20New%20World.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/A%20Hole%20New%20World.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "A Hole New World",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/ol85cpatc09bfd4/A%20Hole%20New%20World.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.712Z"
+  },
+  {
+    "id": "22ada443-a4c9-4f12-ab86-0cd9a5f06c10",
+    "name": "A Rose in the Twilight",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/A%20Rose%20in%20the%20Twilight.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/A%20Rose%20in%20the%20Twilight.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "A Rose in the Twilight",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/rd6fm9qphw5gpgw/A%20Rose%20in%20the%20Twilight.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.713Z"
+  },
+  {
+    "id": "aaa0601e-0700-45b9-a271-036a5612c89c",
+    "name": "ACA - NEOGEO 1st Anniversary",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/ACA%20-%20NEOGEO%201st%20Anniversary.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/ACA%20-%20NEOGEO%201st%20Anniversary.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "ACA - NEOGEO 1st Anniversary",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/mlrdnoa4o538vr8/ACA%20-%20NEOGEO%201st%20Anniversary.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.713Z"
+  },
+  {
+    "id": "b5d9dec8-0a98-48e4-8caa-bd4b056bddab",
+    "name": "Ace Combat 7 - Dynamic Theme 2",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Ace%20Combat%207%20-%20Dynamic%20Theme%202.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Ace%20Combat%207%20-%20Dynamic%20Theme%202.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Ace Combat 7 - Dynamic Theme 2",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/vvptt7bhd994uus/Ace%20Combat%207%20-%20Dynamic%20Theme%202.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.713Z"
+  },
+  {
+    "id": "7fc82e37-d576-4dbb-a02a-dd7ed603e6ee",
+    "name": "Ace Combat 7 - Theme 2",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Ace%20Combat%207%20-%20Theme%202.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Ace%20Combat%207%20-%20Theme%202.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Ace Combat 7 - Theme 2",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/es8jxmcd5znlk4q/Ace%20Combat%207%20-%20Theme%202.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.713Z"
+  },
+  {
+    "id": "cee32fb7-f57f-49fb-92f6-92bb9b8236b8",
+    "name": "ADK Damashii",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/ADK%20Damashii.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/ADK%20Damashii.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "ADK Damashii",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/viltesfjokf1uxj/ADK%20Damashii.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.714Z"
+  },
+  {
+    "id": "df098a4a-7a82-4cb5-b6c3-66a76761bfa2",
+    "name": "Afloat in the Great Wave off Kanagawa With Upgraded Icons",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Afloat%20in%20the%20Great%20Wave%20off%20Kanagawa%20With%20Upgraded%20Icons.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Afloat%20in%20the%20Great%20Wave%20off%20Kanagawa%20With%20Upgraded%20Icons.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Afloat in the Great Wave off Kanagawa With Upgraded Icons",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/h6z3zl14t2vnrsa/Afloat%20in%20the%20Great%20Wave%20off%20Kanagawa%20With%20Upgraded%20Icons.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.714Z"
+  },
+  {
+    "id": "f4dacf2f-f873-4230-860d-e2a1bfbdb780",
+    "name": "Agents of Mayhem",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Agents%20of%20Mayhem.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Agents%20of%20Mayhem.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Agents of Mayhem",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/n95io1hwmhy8b48/Agents%20of%20Mayhem.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.714Z"
+  },
+  {
+    "id": "f3682b7b-15fc-45eb-8bf5-813d316e0789",
+    "name": "Agony",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Agony.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Agony.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Agony",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/7jyuw4m7uxe93gm/Agony.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.714Z"
+  },
+  {
+    "id": "59e54d71-9614-412c-9691-aa80bde8531c",
+    "name": "Ai-chan - Greek Goddess Series - Aphrodite - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Ai-chan%20-%20Greek%20Goddess%20Series%20-%20Aphrodite%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Ai-chan%20-%20Greek%20Goddess%20Series%20-%20Aphrodite%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Ai-chan - Greek Goddess Series - Aphrodite - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/lr39oew8bgm1zxv/Ai-chan%20-%20Greek%20Goddess%20Series%20-%20Aphrodite%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.714Z"
+  },
+  {
+    "id": "510b9da5-abcd-4304-a2f0-72e6ee9ee340",
+    "name": "Ai-chan - Greek Goddess Series - Hebe - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Ai-chan%20-%20Greek%20Goddess%20Series%20-%20Hebe%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Ai-chan%20-%20Greek%20Goddess%20Series%20-%20Hebe%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Ai-chan - Greek Goddess Series - Hebe - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/xxcjxt1gy7q5zgf/Ai-chan%20-%20Greek%20Goddess%20Series%20-%20Hebe%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.715Z"
+  },
+  {
+    "id": "89c4b299-9bc4-4a9b-ad9e-eec53730925c",
+    "name": "Ai-chan - Walk with PlayStation - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Ai-chan%20-%20Walk%20with%20PlayStation%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Ai-chan%20-%20Walk%20with%20PlayStation%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Ai-chan - Walk with PlayStation - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/2gbf0wyy1vetqkq/Ai-chan%20-%20Walk%20with%20PlayStation%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.716Z"
+  },
+  {
+    "id": "077787dd-45a0-4e4d-8850-d208bea69cde",
+    "name": "Aibeya",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Aibeya.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Aibeya.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Aibeya",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/umly6d7s5ikd97x/Aibeya.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.716Z"
+  },
+  {
+    "id": "fe050915-366b-4537-8419-d8b5dd03356b",
+    "name": "Aikagi Kimi to Isshoni Pack - With You",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Aikagi%20Kimi%20to%20Isshoni%20Pack%20-%20With%20You.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Aikagi%20Kimi%20to%20Isshoni%20Pack%20-%20With%20You.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Aikagi Kimi to Isshoni Pack - With You",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/1w3sslf0aghgg06/Aikagi%20Kimi%20to%20Isshoni%20Pack%20-%20With%20You.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.716Z"
+  },
+  {
+    "id": "cfd7efdf-6c74-4626-9b7f-1d13549363de",
+    "name": "Akash - Path of the Five Decisions, Decisions - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Akash%20-%20Path%20of%20the%20Five%20Decisions,%20Decisions%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Akash%20-%20Path%20of%20the%20Five%20Decisions,%20Decisions%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Akash - Path of the Five Decisions, Decisions - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/ajwv5bc6yrrxwzp/Akash%20-%20Path%20of%20the%20Five%20Decisions,%20Decisions%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.716Z"
+  },
+  {
+    "id": "edc8ffcf-6460-4aa4-8378-5450644d082b",
+    "name": "ALIENATION",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/ALIENATION.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/ALIENATION.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "ALIENATION",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/t8e0y9mvkxb5oyf/ALIENATION.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.716Z"
+  },
+  {
+    "id": "e628f1cb-1110-4afc-bce4-4e668ce0e2de",
+    "name": "Alliance Alive HD Remastered - Rainy World",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Alliance%20Alive%20HD%20Remastered%20-%20Rainy%20World.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Alliance%20Alive%20HD%20Remastered%20-%20Rainy%20World.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Alliance Alive HD Remastered - Rainy World",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/c4jmdmh0f5ykhoi/Alliance%20Alive%20HD%20Remastered%20-%20Rainy%20World.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.717Z"
+  },
+  {
+    "id": "737fe55d-01c9-4547-acca-9cbfddd27377",
+    "name": "Amazing Dark Moon - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Amazing%20Dark%20Moon%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Amazing%20Dark%20Moon%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Amazing Dark Moon - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/amn8dx57gakza7u/Amazing%20Dark%20Moon%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.717Z"
+  },
+  {
+    "id": "346985f4-dae1-48ce-b19c-0ae2815d9d25",
+    "name": "Ancient Amuletor Theme - Become One of Them",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Ancient%20Amuletor%20Theme%20-%20Become%20One%20of%20Them.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Ancient%20Amuletor%20Theme%20-%20Become%20One%20of%20Them.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Ancient Amuletor Theme - Become One of Them",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/4xy7yl0ajxul7ss/Ancient%20Amuletor%20Theme%20-%20Become%20One%20of%20Them.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.717Z"
+  },
+  {
+    "id": "5e079e92-6d53-4403-ae53-369e9026f60d",
+    "name": "Animal Office",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Animal%20Office.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Animal%20Office.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Animal Office",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/njo5doag4zbkqnu/Animal%20Office.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.717Z"
+  },
+  {
+    "id": "ef4094bb-9814-447a-b5be-ea50c6f82aef",
+    "name": "Anime Cyberpunk Girl",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Anime%20Cyberpunk%20Girl.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Anime%20Cyberpunk%20Girl.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Anime Cyberpunk Girl",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/1kmnmi8p1xzz31h/Anime%20Cyberpunk%20Girl.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.717Z"
+  },
+  {
+    "id": "8ac66f73-2956-41cc-b4c7-bd5cc2cbf975",
+    "name": "Anne Stokes - Realm of Enchantment - Slide N' Go",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Anne%20Stokes%20-%20Realm%20of%20Enchantment%20-%20Slide%20N'%20Go.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Anne%20Stokes%20-%20Realm%20of%20Enchantment%20-%20Slide%20N'%20Go.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Anne Stokes - Realm of Enchantment - Slide N' Go",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/syg6js7odlcfrbs/Anne%20Stokes%20-%20Realm%20of%20Enchantment%20-%20Slide%20N'%20Go.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.717Z"
+  },
+  {
+    "id": "986c2684-4d5e-4832-b11b-717335b04019",
+    "name": "Apocalyptic Mechanic Robot Sci-Fi War in City Traffic  - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Apocalyptic%20Mechanic%20Robot%20Sci-Fi%20War%20in%20City%20Traffic%20%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Apocalyptic%20Mechanic%20Robot%20Sci-Fi%20War%20in%20City%20Traffic%20%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Apocalyptic Mechanic Robot Sci-Fi War in City Traffic  - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/gyizmhlt71h38wi/Apocalyptic%20Mechanic%20Robot%20Sci-Fi%20War%20in%20City%20Traffic%20%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.718Z"
+  },
+  {
+    "id": "3d136e8e-a8ad-4e12-976a-1cbf8b0a29ec",
+    "name": "AR Bots",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/AR%20Bots.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/AR%20Bots.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "AR Bots",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/myqjxzh3t3jqgvv/AR%20Bots.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.718Z"
+  },
+  {
+    "id": "4868258b-fb97-4d3f-b236-5f1f78284112",
+    "name": "Ar-Nat - Village",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Ar-Nat%20-%20Village.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Ar-Nat%20-%20Village.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Ar-Nat - Village",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/eert7tgmo4x070u/Ar-Nat%20-%20Village.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.721Z"
+  },
+  {
+    "id": "e60412d9-a667-43c7-87b8-bdde1697ac26",
+    "name": "Arca's Path - VR",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Arca's%20Path%20-%20VR.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Arca's%20Path%20-%20VR.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Arca's Path - VR",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/jffqoe0dfl7ohz7/Arca's%20Path%20-%20VR.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.721Z"
+  },
+  {
+    "id": "2d7efab9-d494-49e7-b917-53f8fa837330",
+    "name": "Arcadia Explosion",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Arcadia%20Explosion.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Arcadia%20Explosion.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Arcadia Explosion",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/4mb15n0qputbyvi/Arcadia%20Explosion.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.722Z"
+  },
+  {
+    "id": "09479d3e-fe3b-4ccc-9bcf-c6fd26d04098",
+    "name": "Architectural Perspectives - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Architectural%20Perspectives%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Architectural%20Perspectives%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Architectural Perspectives - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/bre2572op5lhqf0/Architectural%20Perspectives%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.722Z"
+  },
+  {
+    "id": "ecd08485-716a-4757-b3c4-d1ff2adaf9c0",
+    "name": "Arise - Hope",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Arise%20-%20Hope.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Arise%20-%20Hope.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Arise - Hope",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/boubbe46bhywu3o/Arise%20-%20Hope.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.722Z"
+  },
+  {
+    "id": "738ff25c-a32c-4ad0-949c-c25fabe5e566",
+    "name": "Arise - Warmth",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Arise%20-%20Warmth.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Arise%20-%20Warmth.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Arise - Warmth",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/mmkncn7trnoerv7/Arise%20-%20Warmth.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.722Z"
+  },
+  {
+    "id": "84bdc2f1-029d-4983-bbbb-7887d41eba67",
+    "name": "Armored Core - 20th Anniversary",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Armored%20Core%20-%2020th%20Anniversary.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Armored%20Core%20-%2020th%20Anniversary.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Armored Core - 20th Anniversary",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/4yd07bymd03nc0t/Armored%20Core%20-%2020th%20Anniversary.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.723Z"
+  },
+  {
+    "id": "58e778c0-c170-4b45-857b-92d4683152d9",
+    "name": "Artie Artwall",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Artie%20Artwall.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Artie%20Artwall.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Artie Artwall",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/h22ox1m7lafho7x/Artie%20Artwall.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.723Z"
+  },
+  {
+    "id": "3294abbe-2d4c-4561-aca9-43621860bf76",
+    "name": "Assassin's Creed - Odyssey",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Assassin's%20Creed%20-%20Odyssey.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Assassin's%20Creed%20-%20Odyssey.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Assassin's Creed - Odyssey",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/1j9wno2lviaeq4f/Assassin's%20Creed%20-%20Odyssey.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.724Z"
+  },
+  {
+    "id": "b4653620-95aa-490c-a723-d1c958e24267",
+    "name": "Assassin's Creed - Odyssey - Vista",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Assassin's%20Creed%20-%20Odyssey%20-%20Vista.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Assassin's%20Creed%20-%20Odyssey%20-%20Vista.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Assassin's Creed - Odyssey - Vista",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/xydez94657pja68/Assassin's%20Creed%20-%20Odyssey%20-%20Vista.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.724Z"
+  },
+  {
+    "id": "c841520d-d56b-44ef-b8aa-b9a613789bb3",
+    "name": "Assassin's Creed - Origins (Japanese)",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Assassin's%20Creed%20-%20Origins%20(Japanese).webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Assassin's%20Creed%20-%20Origins%20(Japanese).jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Assassin's Creed - Origins (Japanese)",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/sc2tc6ho96eet0d/Assassin's%20Creed%20-%20Origins%20(Japanese).rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.724Z"
+  },
+  {
+    "id": "262a2745-e550-4c2c-a077-63b0eca793bd",
+    "name": "Assassin's Creed - Origins - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Assassin's%20Creed%20-%20Origins%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Assassin's%20Creed%20-%20Origins%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Assassin's Creed - Origins - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/v03u591qm63pack/Assassin's%20Creed%20-%20Origins%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.725Z"
+  },
+  {
+    "id": "958f73fc-495d-4b50-8f36-05a5bebc8daa",
+    "name": "Atelier Firis - Special",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Atelier%20Firis%20-%20Special.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Atelier%20Firis%20-%20Special.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Atelier Firis - Special",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/kqobagczjwac7hj/Atelier%20Firis%20-%20Special.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.725Z"
+  },
+  {
+    "id": "d5cbca95-172c-4a55-b9c1-5c5973153296",
+    "name": "Atelier Sophie - Theme B-1",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Atelier%20Sophie%20-%20Theme%20B-1.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Atelier%20Sophie%20-%20Theme%20B-1.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Atelier Sophie - Theme B-1",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/kev5nchxk5aaxsy/Atelier%20Sophie%20-%20Theme%20B-1.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.725Z"
+  },
+  {
+    "id": "694182ef-4e4b-4738-b8e3-00aca0852e61",
+    "name": "Azur Lane - Crosswave",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Azur%20Lane%20-%20Crosswave.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Azur%20Lane%20-%20Crosswave.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Azur Lane - Crosswave",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/kzso4hlm02sepw6/Azur%20Lane%20-%20Crosswave.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.725Z"
+  },
+  {
+    "id": "a1889198-d8c4-4ccd-b5af-f293285d7958",
+    "name": "Azure Earth Orbital Remastered - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Azure%20Earth%20Orbital%20Remastered%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Azure%20Earth%20Orbital%20Remastered%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Azure Earth Orbital Remastered - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/w50eoq48kqs39lm/Azure%20Earth%20Orbital%20Remastered%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.725Z"
+  },
+  {
+    "id": "ab35a3d7-62cf-4e7f-b364-71c4253b10cc",
+    "name": "Back to Bed - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Back%20to%20Bed%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Back%20to%20Bed%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Back to Bed - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/h6jp5b2db4sfdfv/Back%20to%20Bed%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.726Z"
+  },
+  {
+    "id": "04cbaaa9-7ff9-46ee-804c-60e439971ef4",
+    "name": "Batman - Arkham Knight",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Batman%20-%20Arkham%20Knight.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Batman%20-%20Arkham%20Knight.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Batman - Arkham Knight",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/uz9xn1ml8xapog9/Batman%20-%20Arkham%20Knight.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.726Z"
+  },
+  {
+    "id": "3318bdb9-014a-4fd8-8990-34edee190cca",
+    "name": "Batman - Arkham Knight - Hero & Villain - PS Plus Exclusive",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Batman%20-%20Arkham%20Knight%20-%20Hero%20&%20Villain%20-%20PS%20Plus%20Exclusive.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Batman%20-%20Arkham%20Knight%20-%20Hero%20&%20Villain%20-%20PS%20Plus%20Exclusive.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Batman - Arkham Knight - Hero & Villain - PS Plus Exclusive",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/wzbo8miv84vepod/Batman%20-%20Arkham%20Knight%20-%20Hero%20&%20Villain%20-%20PS%20Plus%20Exclusive.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.726Z"
+  },
+  {
+    "id": "2dd7bce3-1e4e-4c05-bc1c-5c60b09bfe21",
+    "name": "Batman - Arkham Knight - Pre-Order",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Batman%20-%20Arkham%20Knight%20-%20Pre-Order.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Batman%20-%20Arkham%20Knight%20-%20Pre-Order.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Batman - Arkham Knight - Pre-Order",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/oyeafqm43s5slb0/Batman%20-%20Arkham%20Knight%20-%20Pre-Order.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.726Z"
+  },
+  {
+    "id": "8a5de4aa-a836-46a7-a556-2f2d49d0d7d6",
+    "name": "Batman - Return to Arkham",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Batman%20-%20Return%20to%20Arkham.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Batman%20-%20Return%20to%20Arkham.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Batman - Return to Arkham",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/7360cwj10899q7j/Batman%20-%20Return%20to%20Arkham.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.727Z"
+  },
+  {
+    "id": "ee36ca48-1629-4857-9b30-2b61d777ee24",
+    "name": "Batman vs. Superman - Dawn of Justice",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Batman%20vs.%20Superman%20-%20Dawn%20of%20Justice.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Batman%20vs.%20Superman%20-%20Dawn%20of%20Justice.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Batman vs. Superman - Dawn of Justice",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/oa9biwjag1vnslp/Batman%20vs.%20Superman%20-%20Dawn%20of%20Justice.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.727Z"
+  },
+  {
+    "id": "a7236aa4-79fb-415d-ae67-9fb04e305003",
+    "name": "Battlefield Valkyria - Key Visual A",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Battlefield%20Valkyria%20-%20Key%20Visual%20A.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Battlefield%20Valkyria%20-%20Key%20Visual%20A.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Battlefield Valkyria - Key Visual A",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/mm5c54ojgje8g2e/Battlefield%20Valkyria%20-%20Key%20Visual%20A.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.727Z"
+  },
+  {
+    "id": "92e22351-4525-4e2d-907d-aec9e70162c6",
+    "name": "Bearnard's Season Tour",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Bearnard's%20Season%20Tour.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Bearnard's%20Season%20Tour.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Bearnard's Season Tour",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/8mprpr1j7iburqk/Bearnard's%20Season%20Tour.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.727Z"
+  },
+  {
+    "id": "a3726ac4-2f03-4c83-8381-52bc46927266",
+    "name": "Bit Dungeon Plus",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Bit%20Dungeon%20Plus.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Bit%20Dungeon%20Plus.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Bit Dungeon Plus",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/uuqnag69w7piybq/Bit%20Dungeon%20Plus.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.728Z"
+  },
+  {
+    "id": "72f7b232-6d06-4e5b-ab44-365b3746e59f",
+    "name": "Bleed",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Bleed.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Bleed.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Bleed",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/rnpzv7nuvgee4db/Bleed.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.728Z"
+  },
+  {
+    "id": "5239e52b-7c08-42cd-9391-1cfb06e0e25c",
+    "name": "Bloodborne - City of Yharnam",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Bloodborne%20-%20City%20of%20Yharnam.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Bloodborne%20-%20City%20of%20Yharnam.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Bloodborne - City of Yharnam",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/a2mdnozc6u1mln1/Bloodborne%20-%20City%20of%20Yharnam.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.728Z"
+  },
+  {
+    "id": "316347ee-9c28-4890-adab-4d3e53fc4c32",
+    "name": "Bloodborne - Nightmares",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Bloodborne%20-%20Nightmares.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Bloodborne%20-%20Nightmares.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Bloodborne - Nightmares",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/1a17h3izmxepyx7/Bloodborne%20-%20Nightmares.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.728Z"
+  },
+  {
+    "id": "db86e398-db40-4492-ab9e-3ddedda94ee3",
+    "name": "Bloodborne - Platinum",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Bloodborne%20-%20Platinum.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Bloodborne%20-%20Platinum.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Bloodborne - Platinum",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/kq6o187plmvam48/Bloodborne%20-%20Platinum.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.728Z"
+  },
+  {
+    "id": "97e8845a-869e-4ce7-81c6-c31da732a834",
+    "name": "Bloodborne - The Hunter's Dream",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Bloodborne%20-%20The%20Hunter's%20Dream.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Bloodborne%20-%20The%20Hunter's%20Dream.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Bloodborne - The Hunter's Dream",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/plbsrsxea970d6c/Bloodborne%20-%20The%20Hunter's%20Dream.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.732Z"
+  },
+  {
+    "id": "7e83bd96-7803-467c-ac42-8919c28700bf",
+    "name": "Bloodborne - The Old Hunters",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Bloodborne%20-%20The%20Old%20Hunters.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Bloodborne%20-%20The%20Old%20Hunters.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Bloodborne - The Old Hunters",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/9n8zy8vizagn66x/Bloodborne%20-%20The%20Old%20Hunters.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.732Z"
+  },
+  {
+    "id": "700b2e63-ee9c-4fe0-818d-11cdab82d804",
+    "name": "Blue Code - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Blue%20Code%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Blue%20Code%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Blue Code - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/h3d4wphihkj5znk/Blue%20Code%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.733Z"
+  },
+  {
+    "id": "fea27958-48ee-49b3-a299-23e2a1e73d67",
+    "name": "Border Break - Amazing Trees",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Border%20Break%20-%20Amazing%20Trees.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Border%20Break%20-%20Amazing%20Trees.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Border Break - Amazing Trees",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/x3zaddgt1f0sv7d/Border%20Break%20-%20Amazing%20Trees.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.733Z"
+  },
+  {
+    "id": "03bd8bdd-d8e9-4831-9a07-4eafd4495d75",
+    "name": "BORDER BREAK - Main Visual",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/BORDER%20BREAK%20-%20Main%20Visual.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/BORDER%20BREAK%20-%20Main%20Visual.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "BORDER BREAK - Main Visual",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/1gdsm3e6ils9ob6/BORDER%20BREAK%20-%20Main%20Visual.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.733Z"
+  },
+  {
+    "id": "591af1ac-70e1-4d57-b948-f62cf8d58d27",
+    "name": "Borderlands - The Handsome Collection",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Borderlands%20-%20The%20Handsome%20Collection.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Borderlands%20-%20The%20Handsome%20Collection.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Borderlands - The Handsome Collection",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/kf1j4rry14zjgeb/Borderlands%20-%20The%20Handsome%20Collection.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.734Z"
+  },
+  {
+    "id": "39f5cd5f-1115-4016-a565-0211671c1638",
+    "name": "Brawlhalla - Asgard",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Brawlhalla%20-%20Asgard.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Brawlhalla%20-%20Asgard.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Brawlhalla - Asgard",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/7sw8car57wmv00e/Brawlhalla%20-%20Asgard.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.734Z"
+  },
+  {
+    "id": "c7d10017-0618-4cf6-8479-646c79b912a4",
+    "name": "BRIKS - Abduzad Dark Elf Hero HD v2",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/BRIKS%20-%20Abduzad%20Dark%20Elf%20Hero%20HD%20v2.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/BRIKS%20-%20Abduzad%20Dark%20Elf%20Hero%20HD%20v2.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "BRIKS - Abduzad Dark Elf Hero HD v2",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/n54go1kev0ek9v4/BRIKS%20-%20Abduzad%20Dark%20Elf%20Hero%20HD%20v2.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.734Z"
+  },
+  {
+    "id": "69245d2d-668c-4365-9085-e6d5a9320921",
+    "name": "BRIKS - Anime Chika - Dynamic HD",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/BRIKS%20-%20Anime%20Chika%20-%20Dynamic%20HD.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/BRIKS%20-%20Anime%20Chika%20-%20Dynamic%20HD.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "BRIKS - Anime Chika - Dynamic HD",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/dqda9iki3glpj9h/BRIKS%20-%20Anime%20Chika%20-%20Dynamic%20HD.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.735Z"
+  },
+  {
+    "id": "bf5ecf76-e039-4302-a6b6-b8eaaa92e6b3",
+    "name": "BRIKS 2 - Aika Anime - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/BRIKS%202%20-%20Aika%20Anime%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/BRIKS%202%20-%20Aika%20Anime%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "BRIKS 2 - Aika Anime - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/i4y54cmmp60w30k/BRIKS%202%20-%20Aika%20Anime%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.735Z"
+  },
+  {
+    "id": "2cbb7a4c-658a-4dab-b2b2-22d304a2a41f",
+    "name": "BRIKS 2 - Nora - Futbol",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/BRIKS%202%20-%20Nora%20-%20Futbol.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/BRIKS%202%20-%20Nora%20-%20Futbol.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "BRIKS 2 - Nora - Futbol",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/kmylf6ahc6t4itb/BRIKS%202%20-%20Nora%20-%20Futbol.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.735Z"
+  },
+  {
+    "id": "f0365b3d-44fe-43ad-88f6-6ae169a4c085",
+    "name": "Butter & Friends - Babysitter Sim",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Butter%20&%20Friends%20-%20Babysitter%20Sim.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Butter%20&%20Friends%20-%20Babysitter%20Sim.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Butter & Friends - Babysitter Sim",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/u4s03f6kdjpt7dq/Butter%20&%20Friends%20-%20Babysitter%20Sim.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.736Z"
+  },
+  {
+    "id": "dd617915-0dd6-4400-8d50-305d18aac983",
+    "name": "Call of Duty - Advanced Warfare",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Call%20of%20Duty%20-%20Advanced%20Warfare.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Call%20of%20Duty%20-%20Advanced%20Warfare.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Call of Duty - Advanced Warfare",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/6n2ksg9isr1qfri/Call%20of%20Duty%20-%20Advanced%20Warfare.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.736Z"
+  },
+  {
+    "id": "2880d294-2d82-411c-adbd-f152f6ce1616",
+    "name": "Call of Duty - Black Ops 3",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Call%20of%20Duty%20-%20Black%20Ops%203.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Call%20of%20Duty%20-%20Black%20Ops%203.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Call of Duty - Black Ops 3",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/ygl0s3urhfh0err/Call%20of%20Duty%20-%20Black%20Ops%203.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.736Z"
+  },
+  {
+    "id": "aa38251b-ca51-4ca3-a848-53815acaba3c",
+    "name": "Call of Duty - Black Ops 3 - DLC 1 - Awakening",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%201%20-%20Awakening.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%201%20-%20Awakening.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Call of Duty - Black Ops 3 - DLC 1 - Awakening",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/4jj6et335bzwrwp/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%201%20-%20Awakening.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.736Z"
+  },
+  {
+    "id": "664288b9-0c0e-41da-9c3a-f0c1e0dce0f1",
+    "name": "Call of Duty - Black Ops 3 - DLC 2 - Eclipse",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%202%20-%20Eclipse.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%202%20-%20Eclipse.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Call of Duty - Black Ops 3 - DLC 2 - Eclipse",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/d6fpyvo9mhkjpb4/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%202%20-%20Eclipse.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.737Z"
+  },
+  {
+    "id": "25dc7412-88bb-4471-9f3a-f644aa13effa",
+    "name": "Call of Duty - Black Ops 3 - DLC 3 - Stalingrad",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%203%20-%20Stalingrad.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%203%20-%20Stalingrad.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Call of Duty - Black Ops 3 - DLC 3 - Stalingrad",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/emgcj3p4s1asxv6/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%203%20-%20Stalingrad.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.737Z"
+  },
+  {
+    "id": "5d445a46-0916-4107-9460-4a1e507ff4fa",
+    "name": "Call of Duty - Black Ops 3 - DLC 4 - Salvation",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%204%20-%20Salvation.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%204%20-%20Salvation.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Call of Duty - Black Ops 3 - DLC 4 - Salvation",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/uedsugr91zqzqad/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20DLC%204%20-%20Salvation.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.739Z"
+  },
+  {
+    "id": "542464ac-44d6-48f4-b8c0-e7e33007edfe",
+    "name": "Call of Duty - Black Ops 3 - Morg City",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Morg%20City.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Morg%20City.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Call of Duty - Black Ops 3 - Morg City",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/6pfdspxac5b0uoq/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Morg%20City.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.741Z"
+  },
+  {
+    "id": "5dd1d047-1bda-43e5-b9b2-752178d9d5a1",
+    "name": "Call of Duty - Black Ops 3 - Skyjacked",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Skyjacked.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Skyjacked.jpg"
+    ],
+    "themeType": "",
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Call of Duty - Black Ops 3 - Skyjacked",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/d0t0jskz9jx4mnd/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Skyjacked.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.743Z"
+  },
+  {
+    "id": "f446c5c1-1923-438b-abda-21dfa225221c",
+    "name": "Call of Duty - Black Ops 3 - Zombies Celebration - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Zombies%20Celebration%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Zombies%20Celebration%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Call of Duty - Black Ops 3 - Zombies Celebration - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/sc40shwje4sx0a7/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Zombies%20Celebration%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.745Z"
+  },
+  {
+    "id": "36d46dbe-957f-40f7-933d-5578f49cf730",
+    "name": "Call of Duty - Black Ops 3 - Zombies Chronicles - Dynamic",
+    "category": "Temas",
+    "platform": "PS4",
+    "cover": "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/compressed/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Zombies%20Chronicles%20-%20Dynamic.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/full%20preview/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Zombies%20Chronicles%20-%20Dynamic.jpg"
+    ],
+    "themeType": "dynamic",
+    "dynamic": true,
+    "themePreviewVideo": "",
+    "base": [
+      {
+        "name": "Call of Duty - Black Ops 3 - Zombies Chronicles - Dynamic",
+        "server": "MediaFire",
+        "directUrl": "https://www.mediafire.com/file/ipupe5u81vjgtme/Call%20of%20Duty%20-%20Black%20Ops%203%20-%20Zombies%20Chronicles%20-%20Dynamic.rar/file",
+        "archiveFormat": "rar"
+      }
+    ],
+    "updates": [],
+    "dlcs": [],
+    "themeArchiveAuthorized": true,
+    "addedAt": "2026-12-18T19:59:29.747Z"
   }
 ]
