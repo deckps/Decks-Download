@@ -39,7 +39,7 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 <td width="50%" valign="top" align="center"><b>02 — Conexão</b><p><img src="Screenshot_20261218_065455.jpg" width="240" alt="02 — Conexão"></p><p>Com o GoldHEN ativo e o ezRemote Client aberto, conecte o celular e o console à mesma rede. Informe o IP do PS4 e toque em Conectar.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><b>03 — Navegador integrado</b><p><img src="Screenshot_20261218_071045.jpg" width="240" alt="03 — Navegador integrado"></p><p>Abra o navegador para acessar páginas de origem de conteúdo autorizado. O envio de downloads pelo navegador é compatível apenas com o servidor Mocha.</p></td>
+<td width="50%" valign="top" align="center"><b>03 — Navegador integrado</b><p><img src="Screenshot_20261218_071045.jpg" width="240" alt="03 — Navegador integrado"></p><p>O botão Abrir navegador, na tela inicial, abre diretamente a página inicial do SuperPSX. O envio de downloads pelo navegador é compatível apenas com o servidor Mocha.</p></td>
 <td width="50%" valign="top" align="center"><b>04 — Catálogo de jogos</b><p><img src="Screenshot_20261218_065443.jpg" width="240" alt="04 — Catálogo de jogos"></p><p>Explore as categorias PS4 e PS2, utilize a pesquisa e a ordenação. Alguns títulos já possuem a aba de origem cadastrada.</p></td>
 </tr>
 <tr>
@@ -47,6 +47,18 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 <td width="50%" valign="top" align="center"><b>06 — Envio via FTP</b><p><img src="Screenshot_20261218_065458.jpg" width="240" alt="06 — Envio via FTP"></p><p>Ative o FTP no GoldHEN, abra a aba FTP, informe o IP do console e toque em Selecionar arquivo PKG para enviar um arquivo autorizado do celular.</p></td>
 </tr>
 </table>
+
+## Como baixar conteúdos
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><b>PS4</b><p><img src="Screenshot_20261218_072604.jpg" width="240" alt="PS4"></p><p>Selecione um título com página de origem cadastrada e toque em Acessar downloads.</p></td>
+<td width="33%" valign="top" align="center"><b>PS2</b><p><img src="Screenshot_20261218_072613.jpg" width="240" alt="PS2"></p><p>A categoria PS2 utiliza o mesmo botão Acessar downloads.</p></td>
+<td width="33%" valign="top" align="center"><b>Temas</b><p><img src="Screenshot_20261218_072630.jpg" width="240" alt="Temas"></p><p>Selecione um tema e toque em Baixar no PS4.</p></td>
+</tr>
+</table>
+
+Utilize apenas conteúdos que você tenha autorização para baixar.
 
 ## Comunidade
 
