@@ -50,7 +50,9 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 
 ## Comunidade
 
-Lobby — comunidade PlayStation. O convite oficial será adicionado em breve.
+Lobby — comunidade PlayStation.
+
+[**Entrar no Discord do Lobby**](https://discord.gg/dF6hFrPmd6)
 
 ## Aviso
 
