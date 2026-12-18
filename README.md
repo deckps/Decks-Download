@@ -8,7 +8,8 @@ Decks é um aplicativo gratuito para Android que permite gerenciar e enviar down
 
 ## Funcionalidades
 
-- Jogos de PS4, PS2 e temas.
+- Catálogo de jogos de PS4, clássicos do PS2 e mais de 200 temas.
+- Envio de arquivos PKG do celular via FTP.
 - Navegador integrado.
 - Envio de downloads ao console pela rede local.
 - Downloads em segundo plano no PS4.
@@ -29,6 +30,23 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 [**Baixar Decks APK**](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)
 
 [Ver versão mais recente](https://github.com/deckps/Decks-Download/releases/latest)
+
+## Tutorial de utilização
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center"><b>01 — Início</b><p><img src="Screenshot_20261218_065627.jpg" width="240" alt="01 — Início"></p><p>Acompanhe o status do console e acesse Gerenciar conexão ou Abrir navegador.</p></td>
+<td width="50%" valign="top" align="center"><b>02 — Conexão</b><p><img src="Screenshot_20261218_065455.jpg" width="240" alt="02 — Conexão"></p><p>Com o GoldHEN ativo e o ezRemote Client aberto, conecte o celular e o console à mesma rede. Informe o IP do PS4 e toque em Conectar.</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><b>03 — Navegador integrado</b><p><img src="Screenshot_20261218_071045.jpg" width="240" alt="03 — Navegador integrado"></p><p>Abra o navegador para acessar páginas de origem de conteúdo autorizado. O envio de downloads pelo navegador é compatível apenas com o servidor Mocha.</p></td>
+<td width="50%" valign="top" align="center"><b>04 — Catálogo de jogos</b><p><img src="Screenshot_20261218_065443.jpg" width="240" alt="04 — Catálogo de jogos"></p><p>Explore as categorias PS4 e PS2, utilize a pesquisa e a ordenação. Alguns títulos já possuem a aba de origem cadastrada.</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><b>05 — Temas</b><p><img src="Screenshot_20261218_065450.jpg" width="240" alt="05 — Temas"></p><p>Explore mais de 200 temas para personalizar o PS4. Utilize a pesquisa para encontrar o tema desejado.</p></td>
+<td width="50%" valign="top" align="center"><b>06 — Envio via FTP</b><p><img src="Screenshot_20261218_065458.jpg" width="240" alt="06 — Envio via FTP"></p><p>Ative o FTP no GoldHEN, abra a aba FTP, informe o IP do console e toque em Selecionar arquivo PKG para enviar um arquivo autorizado do celular.</p></td>
+</tr>
+</table>
 
 ## Comunidade
 
