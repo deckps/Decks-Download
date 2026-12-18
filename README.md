@@ -40,7 +40,7 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 </tr>
 <tr>
 <td width="50%" valign="top" align="center"><b>03 — Navegador integrado</b><p><img src="Screenshot_20261218_071045.jpg" width="240" alt="03 — Navegador integrado"></p><p>O botão Abrir navegador, na tela inicial, abre diretamente a página inicial do SuperPSX. O envio de downloads pelo navegador é compatível apenas com o servidor Mocha.</p></td>
-<td width="50%" valign="top" align="center"><b>04 — Envio via FTP</b><p><img src="Screenshot_20261218_065458.jpg" width="240" alt="04 — Envio via FTP"></p><p>Ative o FTP no GoldHEN, abra a aba FTP, informe o IP do console e toque em Selecionar arquivo PKG para enviar um arquivo autorizado do celular.</p></td>
+<td width="50%" valign="top" align="center"><b>04 — Envio via FTP</b><p><img src="Screenshot_20261218_065458.jpg" width="240" alt="04 — Envio via FTP"></p><p>Ative o FTP no GoldHEN, abra a aba FTP, informe o IP do console e toque em Selecionar arquivo PKG para enviar um arquivo do celular.</p></td>
 </tr>
 </table>
 
@@ -54,8 +54,6 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 </tr>
 </table>
 
-Utilize apenas conteúdos que você tenha autorização para baixar.
-
 ## Comunidade
 
 Lobby — comunidade PlayStation.
@@ -64,7 +62,7 @@ Lobby — comunidade PlayStation.
 
 ## Aviso
 
-Projeto independente, sem vínculo oficial com a Sony ou PlayStation. Utilize conteúdo que você tenha autorização para baixar.
+Projeto independente, sem vínculo oficial com a Sony ou PlayStation.
 
 ## Créditos
 
