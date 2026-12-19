@@ -31,15 +31,15 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 
 [Ver versão mais recente](https://github.com/deckps/Decks-Download/releases/latest)
 
-## Comunidade
+## 🎮 Faça parte do Lobby
 
-Lobby — comunidade PlayStation.
+Sua experiência vai além do Decks!
 
-[**Entrar no Discord do Lobby**](https://discord.gg/dF6hFrPmd6)
+Conheça outros jogadores, compartilhe descobertas, tire dúvidas, acompanhe novidades do PlayStation e encontre uma galera para jogar junto.
 
-## Aviso
+**Seu próximo ponto de encontro é aqui.**
 
-Projeto independente, sem vínculo oficial com a Sony ou PlayStation.
+[**Entrar no Lobby**](https://discord.gg/dF6hFrPmd6)
 
 ## Créditos
 
