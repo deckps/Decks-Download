@@ -31,26 +31,24 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 
 [Ver versão mais recente](https://github.com/deckps/Decks-Download/releases/latest)
 
-## Tutorial de utilização
+## Imagens do aplicativo
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><b>01 — Início</b><p><img src="Screenshot_20261218_065627.jpg" width="240" alt="01 — Início"></p><p>Acompanhe o status do console e acesse Gerenciar conexão ou Abrir navegador.</p></td>
-<td width="50%" valign="top" align="center"><b>02 — Conexão</b><p><img src="Screenshot_20261218_073237.jpg" width="240" alt="02 — Conexão"></p><p>Com o GoldHEN ativo e o ezRemote Client aberto, conecte o celular e o console à mesma rede. Informe o IP do PS4 e toque em Conectar.</p></td>
+<td width="50%" valign="top" align="center"><b>Início</b><p><img src="Screenshot_20261218_065627.jpg" width="240" alt="Início"></p></td>
+<td width="50%" valign="top" align="center"><b>Conexão</b><p><img src="Screenshot_20261218_073237.jpg" width="240" alt="Conexão"></p></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><b>03 — Navegador integrado</b><p><img src="Screenshot_20261218_071045.jpg" width="240" alt="03 — Navegador integrado"></p><p>O botão Abrir navegador, na tela inicial, abre diretamente a página inicial do SuperPSX. O envio de downloads pelo navegador é compatível apenas com o servidor Mocha.</p></td>
-<td width="50%" valign="top" align="center"><b>04 — Envio via FTP</b><p><img src="Screenshot_20261218_073241.jpg" width="240" alt="04 — Envio via FTP"></p><p>Ative o FTP no GoldHEN, abra a aba FTP, informe o IP do console e toque em Selecionar arquivo PKG para enviar um arquivo do celular.</p></td>
+<td width="50%" valign="top" align="center"><b>Navegador integrado</b><p><img src="Screenshot_20261218_071045.jpg" width="240" alt="Navegador integrado"></p></td>
+<td width="50%" valign="top" align="center"><b>Envio via FTP</b><p><img src="Screenshot_20261218_073241.jpg" width="240" alt="Envio via FTP"></p></td>
 </tr>
 </table>
 
-## Como baixar conteúdos
-
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><b>PS4</b><p><img src="Screenshot_20261218_072604.jpg" width="240" alt="PS4"></p><p>Selecione um título com página de origem cadastrada e toque em Acessar downloads.</p></td>
-<td width="33%" valign="top" align="center"><b>PS2</b><p><img src="Screenshot_20261218_072613.jpg" width="240" alt="PS2"></p><p>A categoria PS2 utiliza o mesmo botão Acessar downloads.</p></td>
-<td width="33%" valign="top" align="center"><b>Temas</b><p><img src="Screenshot_20261218_072630.jpg" width="240" alt="Temas"></p><p>Selecione um tema e toque em Baixar no PS4.</p></td>
+<td width="33%" valign="top" align="center"><b>PS4</b><p><img src="Screenshot_20261218_072604.jpg" width="240" alt="PS4"></p></td>
+<td width="33%" valign="top" align="center"><b>PS2</b><p><img src="Screenshot_20261218_072613.jpg" width="240" alt="PS2"></p></td>
+<td width="33%" valign="top" align="center"><b>Temas</b><p><img src="Screenshot_20261218_072630.jpg" width="240" alt="Temas"></p></td>
 </tr>
 </table>
 
