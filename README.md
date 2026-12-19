@@ -1,35 +1,52 @@
-![Decks — Seu PS4, seus downloads](banner-1.png)
+<p align="center">
+  <img src="banner-1.png" alt="Decks — Seu PS4, seus downloads">
+</p>
 
 # Decks
 
-**Seu PS4, seus downloads, direto do celular.**
+**Seu PS4, seus downloads. Direto do celular para o console.**
 
-Decks é um aplicativo gratuito para Android que permite gerenciar e enviar downloads diretamente ao PS4 desbloqueado.
-
-## Funcionalidades
-
-- Catálogo de jogos de PS4, clássicos do PS2 e mais de 200 temas.
-- Envio de arquivos PKG do celular via FTP.
-- Navegador integrado.
-- Envio de downloads ao console pela rede local.
-- Downloads em segundo plano no PS4.
-
-## Compatibilidade
-
-PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não foram confirmadas.
-
-## Instalação
-
-1. Instale o APK do Decks no Android.
-2. Instale e abra o ezRemote Client no PS4 com GoldHEN.
-3. Conecte o celular e o console à mesma rede.
-4. Informe o IP do PS4 no Decks e teste a conexão.
+O Decks é um aplicativo gratuito para Android que permite enviar e gerenciar downloads no PS4 desbloqueado pela rede local.
 
 ## Download
 
-[**Baixar Decks APK**](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)
+**[⬇ Baixar Decks APK](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)**
 
-[Ver versão mais recente](https://github.com/deckps/Decks-Download/releases/latest)
+[Ver versão mais recente](https://github.com/deckps/Decks-Download/releases/latest) · [Participar da comunidade no Discord](https://discord.gg/dF6hFrPmd6)
+
+## O que você encontra
+
+- Catálogo de PS4, clássicos do PS2 e mais de 100 temas.
+- Navegador integrado para encontrar seus jogos.
+- Downloads direto no PS4, em segundo plano.
+- Envio de arquivos PKG pelo celular via FTP.
+
+## Requisitos
+
+- Celular Android e PS4 com GoldHEN ativo.
+- Celular e PS4 conectados à mesma rede.
+- ezRemote Client no PS4 para o envio de downloads de jogos.
+
+**Firmware testado: 13.52.** A compatibilidade com outras versões não foi confirmada.
+
+## Como usar
+
+### Jogos de PS4 e PS2
+
+1. Instale o Decks no Android.
+2. Instale e abra o ezRemote Client no PS4.
+3. Informe o IP do PS4 na área de conexão do Decks.
+4. Escolha um jogo no catálogo ou no navegador integrado. Os downloads pelo navegador são compatíveis com o servidor **Mocha**.
+5. Envie o download ao console. Depois que começar no PS4, você pode fechar o Decks.
+
+<p align="center"><img src="Screenshot_20261219_031552.jpg" width="280" alt="Navegador integrado do Decks"></p>
+
+### Temas
+
+1. Com o GoldHEN ativo, abra as configurações do GoldHEN no PS4.
+2. Entre em **Servers Settings** e ative as duas opções.
+3. No Decks, escolha um tema no catálogo e inicie o envio.
+4. Aguarde o download e confira a instalação no PS4.
 
 ## Imagens do aplicativo
 
@@ -46,23 +63,11 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 </tr>
 </table>
 
-## Navegador integrado
+## Lobby — nossa comunidade no Discord
 
-Além do catálogo do Decks, você pode navegar livremente pelo SuperPSX, pesquisar e escolher seus jogos manualmente, sem sair do aplicativo.
+Um espaço para quem curte PlayStation desbloqueado, quer tirar dúvidas, acompanhar novidades e compartilhar descobertas.
 
-Atualmente, os downloads são compatíveis apenas com o servidor **Mocha**.
-
-<p align="center"><img src="Screenshot_20261219_031552.jpg" width="300" alt="Navegador integrado"></p>
-
-## Faça parte do nosso servidor no Discord
-
-Sua experiência vai além do Decks!
-
-Conheça outros jogadores, compartilhe descobertas, tire dúvidas, acompanhe novidades do PlayStation e encontre uma galera para jogar junto.
-
-**Seu próximo ponto de encontro é aqui.**
-
-[**Entrar no Lobby**](https://discord.gg/dF6hFrPmd6)
+**[Entrar no Lobby](https://discord.gg/dF6hFrPmd6)**
 
 ## Créditos
 
