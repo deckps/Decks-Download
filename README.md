@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner-1.png" alt="Decks — Seu PS4, seus downloads">
+</p>
+
 # Decks
 
 **Seu PS4, seus downloads. Direto do celular para o console.**
