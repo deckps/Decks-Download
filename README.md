@@ -31,6 +31,21 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 
 [Ver versão mais recente](https://github.com/deckps/Decks-Download/releases/latest)
 
+## Imagens do aplicativo
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><b>Início</b><p><img src="Screenshot_20261219_024706.jpg" width="240" alt="Início"></p></td>
+<td width="33%" valign="top" align="center"><b>Conexão</b><p><img src="Screenshot_20261219_025352.jpg" width="240" alt="Conexão"></p></td>
+<td width="33%" valign="top" align="center"><b>Instalar PKG</b><p><img src="Screenshot_20261219_025355.jpg" width="240" alt="Instalar PKG"></p></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><b>PS4</b><p><img src="Screenshot_20261219_024740.jpg" width="240" alt="PS4"></p></td>
+<td width="33%" valign="top" align="center"><b>PS2</b><p><img src="Screenshot_20261219_025546.jpg" width="240" alt="PS2"></p></td>
+<td width="33%" valign="top" align="center"><b>Temas</b><p><img src="Screenshot_20261219_024733.jpg" width="240" alt="Temas"></p></td>
+</tr>
+</table>
+
 ## Faça parte do nosso servidor no Discord
 
 Sua experiência vai além do Decks!
