@@ -31,27 +31,6 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 
 [Ver versão mais recente](https://github.com/deckps/Decks-Download/releases/latest)
 
-## Imagens do aplicativo
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center"><b>Início</b><p><img src="Screenshot_20261218_065627.jpg" width="240" alt="Início"></p></td>
-<td width="50%" valign="top" align="center"><b>Conexão</b><p><img src="Screenshot_20261218_073237.jpg" width="240" alt="Conexão"></p></td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center"><b>Navegador integrado</b><p><img src="Screenshot_20261218_071045.jpg" width="240" alt="Navegador integrado"></p></td>
-<td width="50%" valign="top" align="center"><b>Envio via FTP</b><p><img src="Screenshot_20261218_073241.jpg" width="240" alt="Envio via FTP"></p></td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center"><b>PS4</b><p><img src="Screenshot_20261218_072604.jpg" width="240" alt="PS4"></p></td>
-<td width="33%" valign="top" align="center"><b>PS2</b><p><img src="Screenshot_20261218_072613.jpg" width="240" alt="PS2"></p></td>
-<td width="33%" valign="top" align="center"><b>Temas</b><p><img src="Screenshot_20261218_072630.jpg" width="240" alt="Temas"></p></td>
-</tr>
-</table>
-
 ## Comunidade
 
 Lobby — comunidade PlayStation.
