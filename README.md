@@ -2,64 +2,39 @@
   <img src="banner-1.png" alt="Decks — Seu PS4, seus downloads">
 </p>
 
-# Decks
-
-**Seu PS4, seus downloads. Direto do celular para o console.**
-
-O Decks é um aplicativo gratuito para Android que permite enviar e gerenciar downloads no PS4 desbloqueado pela rede local.
+Aplicativo gratuito para Android, com suporte ao envio de arquivos PKG via FTP.
 
 ## Download
 
 **[⬇ Baixar Decks APK](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)**
 
-[Ver versão mais recente](https://github.com/deckps/Decks-Download/releases/latest) · [Participar da comunidade no Discord](https://discord.gg/dF6hFrPmd6)
-
-## O que você encontra
-
-- Catálogo de PS4, clássicos do PS2 e mais de 100 temas.
-- Navegador integrado para encontrar seus jogos.
-- Downloads direto no PS4, em segundo plano.
-- Envio de arquivos PKG pelo celular via FTP.
-
 ## Requisitos
 
-- Celular Android e PS4 com GoldHEN ativo.
-- Celular e PS4 conectados à mesma rede.
-- ezRemote Client no PS4 para o envio de downloads de jogos.
-
-**Firmware testado: 13.52.** A compatibilidade com outras versões não foi confirmada.
+- Android e PS4 com GoldHEN ativo, conectados à mesma rede.
+- Firmware testado: **13.52**. Outras versões ainda não foram confirmadas.
 
 ## Como usar
 
 ### Jogos de PS4 e PS2
 
-1. Instale o Decks no Android.
-2. Instale e abra o ezRemote Client no PS4.
-3. Informe o IP do PS4 na área de conexão do Decks.
-4. Escolha um jogo no catálogo ou no navegador integrado. Os downloads pelo navegador são compatíveis com o servidor **Mocha**.
-5. Envie o download ao console. Depois que começar no PS4, você pode fechar o Decks.
+1. Instale e abra o ezRemote Client no PS4.
+2. Conecte o Decks ao IP do console.
+3. Escolha um jogo e envie o download. No navegador integrado, utilize o servidor **Mocha**.
 
 <p align="center"><img src="media/navegador.jpg" width="650" alt="Escolha no celular e baixe no PS4 — navegador integrado e downloads em segundo plano"></p>
 
 ### Temas
 
-1. Com o GoldHEN ativo, abra as configurações do GoldHEN no PS4.
-2. Entre em **Servers Settings** e ative as duas opções.
-3. No Decks, escolha um tema no catálogo e inicie o envio.
-4. Aguarde o download e confira a instalação no PS4.
+Ative as duas opções em **Servers Settings** do GoldHEN e envie o tema pelo catálogo do Decks.
 
 <p align="center"><img src="media/temas.jpg" width="650" alt="Mais de 100 temas, direto para o PS4"></p>
 
-## Lobby — nossa comunidade no Discord
+## Comunidade
 
-Um espaço para quem curte PlayStation desbloqueado, quer tirar dúvidas, acompanhar novidades e compartilhar descobertas.
-
-**[Entrar no Lobby](https://discord.gg/dF6hFrPmd6)**
+Dúvidas, suporte e novidades: **[Entre no Lobby](https://discord.gg/dF6hFrPmd6)**.
 
 ## Créditos
 
-- [cy33hc](https://github.com/cy33hc) — criador do [ezRemote Client](https://github.com/cy33hc/ps4-ezremote-client).
-- [SuperPSX](https://www.superpsx.com/) — fonte das páginas de origem dos jogos.
-- [KiZeo](https://github.com/kizeo404/PS4-THM-KZ) — fonte do catálogo de temas.
-
-Valeu pelo trabalho! 🎮
+- [cy33hc](https://github.com/cy33hc) — [ezRemote Client](https://github.com/cy33hc/ps4-ezremote-client).
+- [SuperPSX](https://www.superpsx.com/) — páginas de origem dos jogos.
+- [KiZeo](https://github.com/kizeo404/PS4-THM-KZ) — catálogo de temas.
