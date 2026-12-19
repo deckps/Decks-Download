@@ -46,6 +46,14 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 </tr>
 </table>
 
+## Navegador integrado
+
+Além do catálogo do Decks, você pode navegar livremente pelo SuperPSX, pesquisar e escolher seus jogos manualmente, sem sair do aplicativo.
+
+Atualmente, os downloads são compatíveis apenas com o servidor **Mocha**.
+
+<p align="center"><img src="Screenshot_20261219_031552.jpg" width="300" alt="Navegador integrado"></p>
+
 ## Faça parte do nosso servidor no Discord
 
 Sua experiência vai além do Decks!
