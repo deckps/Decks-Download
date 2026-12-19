@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="banner-1.png" alt="Decks — Seu PS4, seus downloads">
-</p>
-
 # Decks
 
 **Seu PS4, seus downloads. Direto do celular para o console.**
@@ -39,7 +35,7 @@ O Decks é um aplicativo gratuito para Android que permite enviar e gerenciar do
 4. Escolha um jogo no catálogo ou no navegador integrado. Os downloads pelo navegador são compatíveis com o servidor **Mocha**.
 5. Envie o download ao console. Depois que começar no PS4, você pode fechar o Decks.
 
-<p align="center"><img src="Screenshot_20261219_031552.jpg" width="280" alt="Navegador integrado do Decks"></p>
+<p align="center"><img src="media/navegador.jpg" width="650" alt="Escolha no celular e baixe no PS4 — navegador integrado e downloads em segundo plano"></p>
 
 ### Temas
 
@@ -48,20 +44,7 @@ O Decks é um aplicativo gratuito para Android que permite enviar e gerenciar do
 3. No Decks, escolha um tema no catálogo e inicie o envio.
 4. Aguarde o download e confira a instalação no PS4.
 
-## Imagens do aplicativo
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center"><b>Início</b><p><img src="Screenshot_20261219_024706.jpg" width="240" alt="Início"></p></td>
-<td width="33%" valign="top" align="center"><b>Conexão</b><p><img src="Screenshot_20261219_025352.jpg" width="240" alt="Conexão"></p></td>
-<td width="33%" valign="top" align="center"><b>Instalar PKG</b><p><img src="Screenshot_20261219_025355.jpg" width="240" alt="Instalar PKG"></p></td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center"><b>PS4</b><p><img src="Screenshot_20261219_024740.jpg" width="240" alt="PS4"></p></td>
-<td width="33%" valign="top" align="center"><b>PS2</b><p><img src="Screenshot_20261219_025546.jpg" width="240" alt="PS2"></p></td>
-<td width="33%" valign="top" align="center"><b>Temas</b><p><img src="Screenshot_20261219_024733.jpg" width="240" alt="Temas"></p></td>
-</tr>
-</table>
+<p align="center"><img src="media/temas.jpg" width="650" alt="Mais de 100 temas, direto para o PS4"></p>
 
 ## Lobby — nossa comunidade no Discord
 
