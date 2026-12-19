@@ -64,7 +64,8 @@ Projeto independente, sem vínculo oficial com a Sony ou PlayStation.
 
 ## Créditos
 
-- Agradecimentos a [cy33hc](https://github.com/cy33hc) pelo [ezRemote Client](https://github.com/cy33hc/ps4-ezremote-client), utilizado na integração com o PS4.
-- Agradecimentos ao [SuperPSX](https://www.superpsx.com/), site integrado ao navegador do Decks e utilizado como fonte de páginas de origem do catálogo.
+- [cy33hc](https://github.com/cy33hc) — criador do [ezRemote Client](https://github.com/cy33hc/ps4-ezremote-client).
+- [SuperPSX](https://www.superpsx.com/) — fonte das páginas de origem dos jogos.
+- [KiZeo](https://github.com/kizeo404/PS4-THM-KZ) — fonte do catálogo de temas.
 
-O Decks é um projeto independente.
+Valeu pelo trabalho, galera! 🎮
