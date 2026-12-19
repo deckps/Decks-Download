@@ -31,7 +31,7 @@ PS4 com GoldHEN — firmware testado: **13.52**. Outras versões ainda não fora
 
 [Ver versão mais recente](https://github.com/deckps/Decks-Download/releases/latest)
 
-## 🎮 Faça parte do Lobby
+## Faça parte do nosso servidor no Discord
 
 Sua experiência vai além do Decks!
 
@@ -47,4 +47,4 @@ Conheça outros jogadores, compartilhe descobertas, tire dúvidas, acompanhe nov
 - [SuperPSX](https://www.superpsx.com/) — fonte das páginas de origem dos jogos.
 - [KiZeo](https://github.com/kizeo404/PS4-THM-KZ) — fonte do catálogo de temas.
 
-Valeu pelo trabalho, galera! 🎮
+Valeu pelo trabalho! 🎮
