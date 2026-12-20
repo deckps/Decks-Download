@@ -8,7 +8,7 @@ Aplicativo gratuito para Android, com suporte ao envio de arquivos PKG via FTP.
 
 ## Download
 
-**Decks 1.1 — em breve!**
+**[⬇ Baixar Decks APK](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)**
 
 ## Requisitos
 
