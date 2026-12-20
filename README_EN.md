@@ -1,9 +1,5 @@
 [Português](README.md) | **English**
 
-<p align="center">
-  <img src="media/banner-en.jpg" alt="Decks — Your PS4, your downloads">
-</p>
-
 Free Android download manager for jailbroken PS4 consoles, with support for PKG file transfers via FTP.
 
 ## Download
@@ -25,13 +21,9 @@ Free Android download manager for jailbroken PS4 consoles, with support for PKG 
 
 Once the download starts on the PS4, it continues in the background.
 
-<p align="center"><img src="media/browser-en.jpg" width="650" alt="Choose on your phone and download on PS4 — built-in browser and background downloads"></p>
-
 ### Themes
 
 Choose from over 100 themes. Enable both options in GoldHEN's **Servers Settings**, then send the selected theme from the Decks catalog to your PS4.
-
-<p align="center"><img src="media/themes-en.jpg" width="650" alt="Over 100 themes, straight to your PS4"></p>
 
 ## Community
 
