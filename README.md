@@ -1,9 +1,5 @@
 **Português** | [English](https://github.com/deckps/Decks-Download/tree/english)
 
-<p align="center">
-  <img src="banner-1.png" alt="Decks — Seu PS4, seus downloads">
-</p>
-
 Aplicativo gratuito para Android, com suporte ao envio de arquivos PKG via FTP.
 
 ## Download
@@ -23,13 +19,9 @@ Aplicativo gratuito para Android, com suporte ao envio de arquivos PKG via FTP.
 2. Conecte o Decks ao IP do console.
 3. Escolha um jogo e envie o download. No navegador integrado, utilize o servidor **Mocha**.
 
-<p align="center"><img src="media/navegador.jpg" width="650" alt="Escolha no celular e baixe no PS4 — navegador integrado e downloads em segundo plano"></p>
-
 ### Temas
 
 Ative as duas opções em **Servers Settings** do GoldHEN e envie o tema pelo catálogo do Decks.
-
-<p align="center"><img src="media/temas.jpg" width="650" alt="Mais de 100 temas, direto para o PS4"></p>
 
 ## Comunidade
 
