@@ -1,3 +1,5 @@
+**Português** | [English](README_EN.md)
+
 <p align="center">
   <img src="banner-1.png" alt="Decks — Seu PS4, seus downloads">
 </p>
@@ -6,7 +8,7 @@ Aplicativo gratuito para Android, com suporte ao envio de arquivos PKG via FTP.
 
 ## Download
 
-**[⬇ Baixar Decks APK](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)**
+**Decks 1.1 — em breve!**
 
 ## Requisitos
 
