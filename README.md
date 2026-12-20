@@ -1,4 +1,4 @@
-**Português** | [English](README_EN.md)
+**Português** | [English](https://github.com/deckps/Decks-Download/tree/english)
 
 <p align="center">
   <img src="banner-1.png" alt="Decks — Seu PS4, seus downloads">
