@@ -1,42 +1,44 @@
-**Português** | [English](README_EN.md)
+[Português](https://github.com/deckps/Decks-Download/tree/main) | **English**
 
 <p align="center">
-  <img src="banner-1.png" alt="Decks — Seu PS4, seus downloads">
+  <img src="media/banner-en.jpg" alt="Decks — Your PS4, your downloads">
 </p>
 
-Aplicativo gratuito para Android, com suporte ao envio de arquivos PKG via FTP.
+Free Android download manager for jailbroken PS4 consoles, with support for PKG file transfers via FTP.
 
 ## Download
 
-**[⬇ Baixar Decks APK](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)**
+**[⬇ Download Decks APK](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)**
 
-## Requisitos
+## Requirements
 
-- Android e PS4 com GoldHEN ativo, conectados à mesma rede.
-- Firmware testado: **13.52**. Outras versões ainda não foram confirmadas.
+- Android phone and PS4 with GoldHEN enabled, connected to the same local network.
+- Tested firmware: **13.52**. Compatibility with other versions has not yet been confirmed.
 
-## Como usar
+## How to use
 
-### Jogos de PS4 e PS2
+### PS4 and PS2 games
 
-1. Instale e abra o ezRemote Client no PS4.
-2. Conecte o Decks ao IP do console.
-3. Escolha um jogo e envie o download. No navegador integrado, utilize o servidor **Mocha**.
+1. Install and open ezRemote Client on your PS4.
+2. Connect Decks using your console's IP address.
+3. Select a game and send the download to your PS4. When using the built-in browser, use the **Mocha** server.
 
-<p align="center"><img src="media/navegador.jpg" width="650" alt="Escolha no celular e baixe no PS4 — navegador integrado e downloads em segundo plano"></p>
+Once the download starts on the PS4, it continues in the background.
 
-### Temas
+<p align="center"><img src="media/browser-en.jpg" width="650" alt="Choose on your phone and download on PS4 — built-in browser and background downloads"></p>
 
-Ative as duas opções em **Servers Settings** do GoldHEN e envie o tema pelo catálogo do Decks.
+### Themes
 
-<p align="center"><img src="media/temas.jpg" width="650" alt="Mais de 100 temas, direto para o PS4"></p>
+Choose from over 100 themes. Enable both options in GoldHEN's **Servers Settings**, then send the selected theme from the Decks catalog to your PS4.
 
-## Comunidade
+<p align="center"><img src="media/themes-en.jpg" width="650" alt="Over 100 themes, straight to your PS4"></p>
 
-Dúvidas, suporte e novidades: **[Entre no Lobby](https://discord.gg/dF6hFrPmd6)**.
+## Community
 
-## Créditos
+Questions, support and updates: **[Join the Lobby](https://discord.gg/dF6hFrPmd6)**.
+
+## Credits
 
 - [cy33hc](https://github.com/cy33hc) — [ezRemote Client](https://github.com/cy33hc/ps4-ezremote-client).
-- [SuperPSX](https://www.superpsx.com/) — páginas de origem dos jogos.
-- [KiZeo](https://github.com/kizeo404/PS4-THM-KZ) — catálogo de temas.
+- [SuperPSX](https://www.superpsx.com/) — game source pages.
+- [KiZeo](https://github.com/kizeo404/PS4-THM-KZ) — theme catalog.
