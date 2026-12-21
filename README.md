@@ -31,23 +31,11 @@
 - Android phone and PS4 with GoldHEN enabled, connected to the same local network.
 - Tested firmware: **13.52**. Compatibility with other versions has not yet been confirmed.
 
-## How to use
+## Join the Lobby
 
-### PS4 and PS2 games
+Connect with the community, share your experiences, get support and stay up to date with Decks.
 
-1. Install and open Deck Manager on your PS4.
-2. Connect Decks using the QR code or your console's IP address.
-3. Select a game and send the download to your PS4. When using the built-in browser, use the **Mocha** server.
-
-Background downloads continue through the PS4 system. In Deck Manager mode, keep the homebrew open while downloading.
-
-### Themes
-
-Choose from over 100 themes. Enable both options in GoldHEN's **Servers Settings**, then send the selected theme from the Decks catalog to your PS4.
-
-## Community
-
-Questions, support and updates: **[Join the Lobby](https://discord.gg/dF6hFrPmd6)**.
+[![Join the Lobby](https://img.shields.io/badge/Discord-Join%20the%20Lobby-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dF6hFrPmd6)
 
 ## Credits
 
