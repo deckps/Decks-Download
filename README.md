@@ -14,11 +14,17 @@
 
 **[⬇ Deck Manager PKG — Releases](https://github.com/deckps/Decks-Download/releases)**
 
-## Deck Manager — Capturas de tela
+## Funcionalidades do Deck Manager
+
+### Conexão e informações do console
 
 ![inicio](https://raw.githubusercontent.com/deckps/Decks-Download/main/screenshots/deck-manager/pt-br/inicio.jpg)
 
+### Gerenciamento de downloads e instalações
+
 ![downloads](https://raw.githubusercontent.com/deckps/Decks-Download/main/screenshots/deck-manager/pt-br/downloads.jpg)
+
+### Configurações do Deck Manager
 
 ![configuracoes](https://raw.githubusercontent.com/deckps/Decks-Download/main/screenshots/deck-manager/pt-br/configuracoes.jpg)
 
