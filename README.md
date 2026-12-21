@@ -4,7 +4,7 @@
 
 **Decks** — free Android app with an integrated browser and PKG file transfers via FTP.
 
-**Deck Manager** — PS4 download and installation manager with Decks connectivity, history and storage information.
+**Deck Manager** — PS4 download and installation manager integrated with Decks. Choose between background downloads through the PS4 system or downloading within Deck Manager, followed by automatic installation once the download is complete.
 
 ## Download
 
@@ -33,7 +33,7 @@
 2. Connect Decks using the QR code or your console's IP address.
 3. Select a game and send the download to your PS4. When using the built-in browser, use the **Mocha** server.
 
-Once the download starts on the PS4, it continues in the background.
+Background downloads continue through the PS4 system. In Deck Manager mode, keep the homebrew open while downloading.
 
 ### Themes
 
@@ -45,6 +45,4 @@ Questions, support and updates: **[Join the Lobby](https://discord.gg/dF6hFrPmd6
 
 ## Credits
 
-- [cy33hc](https://github.com/cy33hc) — [ezRemote Client](https://github.com/cy33hc/ps4-ezremote-client).
-- [SuperPSX](https://www.superpsx.com/) — game source pages.
-- [KiZeo](https://github.com/kizeo404/PS4-THM-KZ) — theme catalog.
+Deck Manager is based on [FPKGi+](https://github.com/jw-notes/FPKGiPLUS-PS4), developed by [jw-notes](https://github.com/jw-notes), under the GPL-3.0 license.
