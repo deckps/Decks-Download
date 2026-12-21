@@ -12,6 +12,14 @@
 
 **[⬇ Deck Manager PKG — Releases](https://github.com/deckps/Decks-Download/releases)**
 
+## Deck Manager — Screenshots
+
+![home](https://raw.githubusercontent.com/deckps/Decks-Download/main/screenshots/deck-manager/en/home.jpg)
+
+![downloads](https://raw.githubusercontent.com/deckps/Decks-Download/main/screenshots/deck-manager/en/downloads.jpg)
+
+![settings](https://raw.githubusercontent.com/deckps/Decks-Download/main/screenshots/deck-manager/en/settings.jpg)
+
 ## Requirements
 
 - Android phone and PS4 with GoldHEN enabled, connected to the same local network.
