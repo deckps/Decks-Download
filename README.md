@@ -33,7 +33,7 @@
 - Android e PS4 com GoldHEN ativo, conectados à mesma rede.
 - Firmware testado: **13.52**. Outras versões ainda não foram confirmadas.
 
-## Entre no Lobby
+## Entre no nosso Servidor
 
 Faça parte da nossa comunidade, compartilhe experiências, tire dúvidas e acompanhe as novidades do Decks.
 
