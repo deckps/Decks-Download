@@ -33,21 +33,11 @@
 - Android e PS4 com GoldHEN ativo, conectados à mesma rede.
 - Firmware testado: **13.52**. Outras versões ainda não foram confirmadas.
 
-## Como usar
+## Entre no Lobby
 
-### Jogos de PS4 e PS2
+Faça parte da nossa comunidade, compartilhe experiências, tire dúvidas e acompanhe as novidades do Decks.
 
-1. Instale e abra o Deck Manager no PS4.
-2. Conecte o Decks pelo QR Code ou IP do console.
-3. Escolha um jogo e envie o download. No navegador integrado, utilize o servidor **Mocha**.
-
-### Temas
-
-Ative as duas opções em **Servers Settings** do GoldHEN e envie o tema pelo catálogo do Decks.
-
-## Comunidade
-
-Dúvidas, suporte e novidades: **[Entre no Lobby](https://discord.gg/dF6hFrPmd6)**.
+[![Entre no Lobby](https://img.shields.io/badge/Discord-Entre%20no%20Lobby-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dF6hFrPmd6)
 
 ## Créditos
 
