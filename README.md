@@ -1,5 +1,7 @@
 **Português** | [English](https://github.com/deckps/Decks-Download/tree/english)
 
+![Decks e Deck Manager](https://raw.githubusercontent.com/deckps/Decks-Download/main/banner.png)
+
 # Decks & Deck Manager
 
 **Decks** — aplicativo gratuito para Android, com navegador integrado e envio de arquivos PKG via FTP.
@@ -11,6 +13,14 @@
 **[⬇ Baixar Decks APK](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)**
 
 **[⬇ Deck Manager PKG — Releases](https://github.com/deckps/Decks-Download/releases)**
+
+## Deck Manager — Capturas de tela
+
+![inicio](https://raw.githubusercontent.com/deckps/Decks-Download/main/screenshots/deck-manager/pt-br/inicio.jpg)
+
+![downloads](https://raw.githubusercontent.com/deckps/Decks-Download/main/screenshots/deck-manager/pt-br/downloads.jpg)
+
+![configuracoes](https://raw.githubusercontent.com/deckps/Decks-Download/main/screenshots/deck-manager/pt-br/configuracoes.jpg)
 
 ## Requisitos
 
