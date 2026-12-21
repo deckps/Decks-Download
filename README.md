@@ -1,10 +1,16 @@
 [Português](https://github.com/deckps/Decks-Download/tree/main) | **English**
 
-Free Android download manager for jailbroken PS4 consoles, with support for PKG file transfers via FTP.
+# Decks & Deck Manager
+
+**Decks** — free Android app with an integrated browser and PKG file transfers via FTP.
+
+**Deck Manager** — PS4 download and installation manager with Decks connectivity, history and storage information.
 
 ## Download
 
 **[⬇ Download Decks APK](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)**
+
+**[⬇ Deck Manager PKG — Releases](https://github.com/deckps/Decks-Download/releases)**
 
 ## Requirements
 
@@ -15,8 +21,8 @@ Free Android download manager for jailbroken PS4 consoles, with support for PKG 
 
 ### PS4 and PS2 games
 
-1. Install and open ezRemote Client on your PS4.
-2. Connect Decks using your console's IP address.
+1. Install and open Deck Manager on your PS4.
+2. Connect Decks using the QR code or your console's IP address.
 3. Select a game and send the download to your PS4. When using the built-in browser, use the **Mocha** server.
 
 Once the download starts on the PS4, it continues in the background.
