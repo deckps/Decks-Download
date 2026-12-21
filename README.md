@@ -4,7 +4,7 @@
 
 # Decks & Deck Manager
 
-**Decks** — aplicativo gratuito para Android, com navegador integrado e envio de arquivos PKG via FTP.
+**Decks** — aplicativo gratuito para Android que permite enviar downloads diretamente ao PS4 pelo catálogo ou navegador integrado, sem armazenar os arquivos no celular. Também oferece uma opção independente de transferência via FTP para enviar arquivos locais do celular ao console.
 
 **Deck Manager** — gerenciador de downloads e instalações para PS4, integrado ao Decks. Permite escolher entre o download em segundo plano pelo sistema do PS4 e o download pelo próprio Deck Manager, seguido da instalação automática após a conclusão.
 
