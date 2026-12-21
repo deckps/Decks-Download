@@ -6,7 +6,7 @@
 
 **Decks** — aplicativo gratuito para Android, com navegador integrado e envio de arquivos PKG via FTP.
 
-**Deck Manager** — gerenciador de downloads e instalações para PS4, com conexão ao Decks, histórico e informações de armazenamento.
+**Deck Manager** — gerenciador de downloads e instalações para PS4, integrado ao Decks. Permite escolher entre o download em segundo plano pelo sistema do PS4 e o download pelo próprio Deck Manager, seguido da instalação automática após a conclusão.
 
 ## Download
 
@@ -45,6 +45,4 @@ Dúvidas, suporte e novidades: **[Entre no Lobby](https://discord.gg/dF6hFrPmd6)
 
 ## Créditos
 
-- [cy33hc](https://github.com/cy33hc) — [ezRemote Client](https://github.com/cy33hc/ps4-ezremote-client).
-- [SuperPSX](https://www.superpsx.com/) — páginas de origem dos jogos.
-- [KiZeo](https://github.com/kizeo404/PS4-THM-KZ) — catálogo de temas.
+O Deck Manager é baseado no [FPKGi+](https://github.com/jw-notes/FPKGiPLUS-PS4), desenvolvido por [jw-notes](https://github.com/jw-notes), sob a licença GPL-3.0.
