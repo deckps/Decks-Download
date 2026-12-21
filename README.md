@@ -1,10 +1,16 @@
 **Português** | [English](https://github.com/deckps/Decks-Download/tree/english)
 
-Aplicativo gratuito para Android, com suporte ao envio de arquivos PKG via FTP.
+# Decks & Deck Manager
+
+**Decks** — aplicativo gratuito para Android, com navegador integrado e envio de arquivos PKG via FTP.
+
+**Deck Manager** — gerenciador de downloads e instalações para PS4, com conexão ao Decks, histórico e informações de armazenamento.
 
 ## Download
 
 **[⬇ Baixar Decks APK](https://github.com/deckps/Decks-Download/releases/latest/download/Decks.apk)**
+
+**[⬇ Deck Manager PKG — Releases](https://github.com/deckps/Decks-Download/releases)**
 
 ## Requisitos
 
@@ -15,8 +21,8 @@ Aplicativo gratuito para Android, com suporte ao envio de arquivos PKG via FTP.
 
 ### Jogos de PS4 e PS2
 
-1. Instale e abra o ezRemote Client no PS4.
-2. Conecte o Decks ao IP do console.
+1. Instale e abra o Deck Manager no PS4.
+2. Conecte o Decks pelo QR Code ou IP do console.
 3. Escolha um jogo e envie o download. No navegador integrado, utilize o servidor **Mocha**.
 
 ### Temas
