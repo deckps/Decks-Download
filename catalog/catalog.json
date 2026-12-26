@@ -1,1 +1,5 @@
-{"schemaVersion":1,"platform":"ps4","items":[{"platform":"ps4","authorized":true,"featured":false,"id":"mxml2pnw-0gzr02v5","name":"A Hat in Time","category":"Jogos","cusa":"CUSA09267","region":"USA","genre":"","description":"","firmware":"9.00","version":"01.04","license":"Autorização de distribuição declarada pelo administrador (confirmação coletiva)","packageUrl":"https:\/\/archive.org\/download\/ps4-fpkg-collection-english-a\/A%20Hat%20in%20Time%20-%20[US]%20[EN]%20[1.04].pkg","sizeBytes":7746420736,"packages":[]}]}
+{
+  "schemaVersion": 1,
+  "platform": "ps4",
+  "items": []
+}
