@@ -14,6 +14,10 @@ Send downloads directly to your PS4, manage files, install themes and track prog
 
 Manage downloads and installations directly on your console, with background download support and Decks integration.
 
+Modified version of [FPKGi+](https://github.com/jw-notes/FPKGiPLUS-PS4), under GPL-3.0-or-later.
+
+Based on FPKGi+ by jw-notes - https://github.com/jw-notes
+
 ![PKG — Coming soon](https://img.shields.io/badge/PKG-Coming%20soon-6b7280?style=for-the-badge&logo=playstation&logoColor=white)
 
 ---
