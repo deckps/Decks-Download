@@ -1,6 +1,6 @@
 **Português** | [English](https://github.com/deckps/Decks-Download/tree/english)
 
-# Decks & Deck Manager
+# Decks & PS4 Downloads
 
 Seu PS4 conectado ao Android.
 
@@ -10,7 +10,7 @@ Envie downloads diretamente ao PS4, gerencie arquivos, instale temas e acompanhe
 
 ![APK — Em breve](https://img.shields.io/badge/APK-Em%20breve-6b7280?style=for-the-badge&logo=android&logoColor=white)
 
-## Deck Manager — PS4
+## PS4 Downloads — PS4
 
 Gerencie downloads e instalações diretamente no console, com suporte a downloads em segundo plano e integração com o Decks.
 
