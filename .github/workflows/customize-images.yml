@@ -1,0 +1,51 @@
+name: Copiar imagens do PS4 Customize
+on:
+  push:
+    branches: [ps4-customize]
+    paths: ['.github/workflows/customize-images.yml']
+permissions:
+  contents: write
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copiar imagens e criar catálogo separado
+        run: |
+          set -eu
+          src=$(mktemp -d)
+          git -C "$src" init -q
+          git -C "$src" fetch --depth=1 https://github.com/kizeo404/PS4-THM-KZ.git 2eb12f5eea8230361ef0cb4fc10e1d6dc9dbc14b
+          git -C "$src" checkout -q FETCH_HEAD
+          python3 - "$src" <<'PY'
+          import sys,json,uuid
+          from pathlib import Path
+          from urllib.parse import unquote
+          root=Path(sys.argv[1]).resolve()
+          base='https://raw.githubusercontent.com/deckps/Decks-Download/ps4-customize/'
+          data=[x for x in json.loads(Path('catalog/games.json').read_text()) if x['category']=='Temas']
+          assert len(data)==len({x['id'] for x in data})==800
+          def copy(url,folder,ext):
+              assert url.startswith('https://raw.githubusercontent.com/kizeo404/PS4-THM-KZ/main/')
+              p=(root/unquote(url.split('/main/',1)[1])).resolve()
+              assert p.is_relative_to(root) and p.suffix==ext
+              dest=Path('themes',folder,str(uuid.UUID(item['id']))+ext)
+              dest.parent.mkdir(exist_ok=True,parents=True)
+              buf=p.read_bytes()
+              assert buf.startswith(b'\xff\xd8\xff') if ext=='.jpg' else buf[8:12]==b'WEBP'
+              dest.write_bytes(buf)
+              assert dest.read_bytes()==buf
+              return base+str(dest)
+          for item in data:
+              item['cover']=copy(item['cover'],'covers','.webp')
+              item['screenshots']=[copy(u,'previews','.jpg') for u in item['screenshots']]
+          assert len(list(Path('themes/previews').glob('*.jpg')))==800
+          Path('catalog/themes.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add themes catalog/themes.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "PS4 Customize: copiar 800 capas e 800 prévias sem alterar games.json"
+          git push origin HEAD:ps4-customize
