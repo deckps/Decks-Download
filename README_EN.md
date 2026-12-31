@@ -1,27 +1,30 @@
-[Português](https://github.com/deckps/Decks-Download/tree/main) | **English**
+<p align="center">
+  <a href="README.md">Português</a> · <b>English</b>
+</p>
 
-# Decks & PS4 Downloads
+<p align="center">
+  <img src="assets/readme/banner.webp" alt="Decks and PS4 Downloads — Android and PlayStation 4" width="100%">
+</p>
 
-Your PS4 connected to Android.
+<p align="center"><b>Your PS4 connected to Android.</b></p>
 
-## Decks — Android
+<p align="center">
+  <img src="assets/readme/apk-en.webp" alt="Download APK — Android, coming soon" width="46%">
+  &nbsp;
+  <img src="assets/readme/pkg-en.webp" alt="Download PKG — PlayStation 4, coming soon" width="46%">
+</p>
 
-Send downloads directly to your PS4, manage files, install themes and track progress from your phone.
-
-![APK — Coming soon](https://img.shields.io/badge/APK-Coming%20soon-6b7280?style=for-the-badge&logo=android&logoColor=white)
-
-## PS4 Downloads — PS4
-
-Manage downloads and installations directly on your console, with background download support and Decks integration.
-
-Modified version of [FPKGi+](https://github.com/jw-notes/FPKGiPLUS-PS4), under GPL-3.0-or-later.
-
-Based on FPKGi+ by jw-notes - https://github.com/jw-notes
-
-![PKG — Coming soon](https://img.shields.io/badge/PKG-Coming%20soon-6b7280?style=for-the-badge&logo=playstation&logoColor=white)
+<p align="center">
+  <a href="https://deckps.online/"><b>Official website and tutorials</b></a> ·
+  <a href="https://discord.gg/dF6hFrPmd6"><b>Lobby support</b></a>
+</p>
 
 ---
 
-[![Join the Lobby](https://img.shields.io/badge/Discord-Join%20the%20Lobby-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dF6hFrPmd6)
+**Decks (Android)** — Send downloads to your PS4, manage files, install themes and track progress from your phone.
 
-[Credits and licenses](CREDITS.md)
+**PS4 Downloads (PS4)** — Manage downloads and installations on the console, with background download support and Decks integration.
+
+---
+
+<sub>PS4 Downloads is a modified version of <a href="https://github.com/jw-notes/FPKGiPLUS-PS4">FPKGi+ by jw-notes</a>, under GPL-3.0-or-later. <a href="CREDITS.md">Credits and licenses</a>.</sub>
