@@ -9,9 +9,9 @@
 <p align="center"><b>Seu PS4 conectado ao Android.</b></p>
 
 <p align="center">
-  <a href="https://github.com/deckps/ps4-downloads/releases"><img src="https://img.shields.io/badge/Baixar%20APK-2458A6?style=flat&logo=android&logoColor=white" alt="Baixar APK"></a>
+  <a href="https://github.com/deckps/ps4-downloads/releases"><img src="https://img.shields.io/badge/Baixar%20APK-2458A6?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK" height="34"></a>
   &nbsp;
-  <a href="https://github.com/deckps/ps4-downloads/releases"><img src="https://img.shields.io/badge/Baixar%20PKG-2458A6?style=flat&logo=playstation&logoColor=white" alt="Baixar PKG"></a>
+  <a href="https://github.com/deckps/ps4-downloads/releases"><img src="https://img.shields.io/badge/Baixar%20PKG-2458A6?style=for-the-badge&logo=playstation&logoColor=white" alt="Baixar PKG" height="34"></a>
 </p>
 
 <p align="center">
