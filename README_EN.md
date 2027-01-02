@@ -9,9 +9,9 @@
 <p align="center"><b>Your PS4 connected to Android.</b></p>
 
 <p align="center">
-  <a href="https://github.com/deckps/ps4-downloads/releases"><img src="https://img.shields.io/badge/Download%20APK-2458A6?style=flat&logo=android&logoColor=white" alt="Download APK"></a>
+  <a href="https://github.com/deckps/ps4-downloads/releases"><img src="https://img.shields.io/badge/Download%20APK-2458A6?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" height="34"></a>
   &nbsp;
-  <a href="https://github.com/deckps/ps4-downloads/releases"><img src="https://img.shields.io/badge/Download%20PKG-2458A6?style=flat&logo=playstation&logoColor=white" alt="Download PKG"></a>
+  <a href="https://github.com/deckps/ps4-downloads/releases"><img src="https://img.shields.io/badge/Download%20PKG-2458A6?style=for-the-badge&logo=playstation&logoColor=white" alt="Download PKG" height="34"></a>
 </p>
 
 <p align="center">
