@@ -22,6 +22,6 @@ Based on FPKGi+ by jw-notes - https://github.com/jw-notes
 
 ---
 
-[![Join the Lobby](https://img.shields.io/badge/Discord-Join%20the%20Lobby-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dF6hFrPmd6)
+[![Official website](https://img.shields.io/badge/Official%20website-273B57?style=for-the-badge)](https://deckps.online/) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dF6hFrPmd6)
 
 [Credits and licenses](CREDITS.md)
