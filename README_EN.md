@@ -8,7 +8,7 @@ Your PS4 connected to Android.
 
 Send downloads directly to your PS4, manage files, install themes and track progress from your phone.
 
-[![Download APK](https://img.shields.io/badge/Download%20APK-2458A6?style=flat&logo=android&logoColor=white)](https://github.com/deckps/ps4-downloads/releases)
+[![Download APK](https://img.shields.io/badge/Download%20APK-2458A6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/deckps/ps4-downloads/releases)
 
 ## PS4 Downloads — PS4
 
@@ -18,7 +18,7 @@ Modified version of [FPKGi+](https://github.com/jw-notes/FPKGiPLUS-PS4), under G
 
 Based on FPKGi+ by jw-notes - https://github.com/jw-notes
 
-[![Download PKG](https://img.shields.io/badge/Download%20PKG-2458A6?style=flat&logo=playstation&logoColor=white)](https://github.com/deckps/ps4-downloads/releases)
+[![Download PKG](https://img.shields.io/badge/Download%20PKG-2458A6?style=for-the-badge&logo=playstation&logoColor=white)](https://github.com/deckps/ps4-downloads/releases)
 
 ---
 
