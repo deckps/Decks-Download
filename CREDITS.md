@@ -1,6 +1,6 @@
 # Credits and licenses
 
-[Português](https://github.com/deckps/Decks-Download/blob/main/CREDITS.md) | [English](https://github.com/deckps/Decks-Download/blob/english/CREDITS.md)
+[Português](https://github.com/deckps/ps4-downloads/blob/main/CREDITS.md) | [English](https://github.com/deckps/ps4-downloads/blob/english/CREDITS.md)
 
 ## PS4 Downloads — PS4
 
